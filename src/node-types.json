@@ -1,0 +1,7468 @@
+[
+  {
+    "type": "abstype_decl",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "abstype_decl",
+          "named": true
+        },
+        {
+          "type": "annotated_decl",
+          "named": true
+        },
+        {
+          "type": "conbind",
+          "named": true
+        },
+        {
+          "type": "datatype_decl",
+          "named": true
+        },
+        {
+          "type": "datatype_repl",
+          "named": true
+        },
+        {
+          "type": "effect_decl",
+          "named": true
+        },
+        {
+          "type": "exception_decl",
+          "named": true
+        },
+        {
+          "type": "export_decl",
+          "named": true
+        },
+        {
+          "type": "fixity_decl",
+          "named": true
+        },
+        {
+          "type": "fun_decl",
+          "named": true
+        },
+        {
+          "type": "functor_decl",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "import_decl",
+          "named": true
+        },
+        {
+          "type": "interface_decl",
+          "named": true
+        },
+        {
+          "type": "local_decl",
+          "named": true
+        },
+        {
+          "type": "module_decl",
+          "named": true
+        },
+        {
+          "type": "open_decl",
+          "named": true
+        },
+        {
+          "type": "signature_decl",
+          "named": true
+        },
+        {
+          "type": "structure_decl",
+          "named": true
+        },
+        {
+          "type": "typbind",
+          "named": true
+        },
+        {
+          "type": "type_decl",
+          "named": true
+        },
+        {
+          "type": "tyvar_seq",
+          "named": true
+        },
+        {
+          "type": "val_decl",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "annotated_decl",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "abstype_decl",
+          "named": true
+        },
+        {
+          "type": "annotated_decl",
+          "named": true
+        },
+        {
+          "type": "annotation",
+          "named": true
+        },
+        {
+          "type": "datatype_decl",
+          "named": true
+        },
+        {
+          "type": "datatype_repl",
+          "named": true
+        },
+        {
+          "type": "effect_decl",
+          "named": true
+        },
+        {
+          "type": "exception_decl",
+          "named": true
+        },
+        {
+          "type": "export_decl",
+          "named": true
+        },
+        {
+          "type": "fixity_decl",
+          "named": true
+        },
+        {
+          "type": "fun_decl",
+          "named": true
+        },
+        {
+          "type": "functor_decl",
+          "named": true
+        },
+        {
+          "type": "import_decl",
+          "named": true
+        },
+        {
+          "type": "interface_decl",
+          "named": true
+        },
+        {
+          "type": "local_decl",
+          "named": true
+        },
+        {
+          "type": "module_decl",
+          "named": true
+        },
+        {
+          "type": "open_decl",
+          "named": true
+        },
+        {
+          "type": "signature_decl",
+          "named": true
+        },
+        {
+          "type": "structure_decl",
+          "named": true
+        },
+        {
+          "type": "type_decl",
+          "named": true
+        },
+        {
+          "type": "val_decl",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "annotation",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "annotation_body",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "annotation_body",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "identifier",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "identifier",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "app_exp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "collection_exp",
+          "named": true
+        },
+        {
+          "type": "deref_exp",
+          "named": true
+        },
+        {
+          "type": "hole_exp",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "interpolated_string",
+          "named": true
+        },
+        {
+          "type": "let_exp",
+          "named": true
+        },
+        {
+          "type": "list_exp",
+          "named": true
+        },
+        {
+          "type": "multiline_string",
+          "named": true
+        },
+        {
+          "type": "named_arg_exp",
+          "named": true
+        },
+        {
+          "type": "op_exp",
+          "named": true
+        },
+        {
+          "type": "paren_exp",
+          "named": true
+        },
+        {
+          "type": "raw_string",
+          "named": true
+        },
+        {
+          "type": "real_literal",
+          "named": true
+        },
+        {
+          "type": "record_exp",
+          "named": true
+        },
+        {
+          "type": "record_selector",
+          "named": true
+        },
+        {
+          "type": "sequence_exp",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_exp",
+          "named": true
+        },
+        {
+          "type": "unit_exp",
+          "named": true
+        },
+        {
+          "type": "vid_exp",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "app_pat",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "hole_pat",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "list_pat",
+          "named": true
+        },
+        {
+          "type": "op_pat",
+          "named": true
+        },
+        {
+          "type": "paren_pat",
+          "named": true
+        },
+        {
+          "type": "record_pat",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_pat",
+          "named": true
+        },
+        {
+          "type": "unit_pat",
+          "named": true
+        },
+        {
+          "type": "vid_pat",
+          "named": true
+        },
+        {
+          "type": "wildcard_pat",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "ascription_strexp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "ascription_strexp",
+          "named": true
+        },
+        {
+          "type": "begin_strexp",
+          "named": true
+        },
+        {
+          "type": "functor_app_strexp",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "let_strexp",
+          "named": true
+        },
+        {
+          "type": "longid",
+          "named": true
+        },
+        {
+          "type": "opaque_ascription_strexp",
+          "named": true
+        },
+        {
+          "type": "sig_sigexp",
+          "named": true
+        },
+        {
+          "type": "struct_strexp",
+          "named": true
+        },
+        {
+          "type": "where_type_sigexp",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "begin_strexp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "abstype_decl",
+          "named": true
+        },
+        {
+          "type": "annotated_decl",
+          "named": true
+        },
+        {
+          "type": "datatype_decl",
+          "named": true
+        },
+        {
+          "type": "datatype_repl",
+          "named": true
+        },
+        {
+          "type": "effect_decl",
+          "named": true
+        },
+        {
+          "type": "exception_decl",
+          "named": true
+        },
+        {
+          "type": "export_decl",
+          "named": true
+        },
+        {
+          "type": "fixity_decl",
+          "named": true
+        },
+        {
+          "type": "fun_decl",
+          "named": true
+        },
+        {
+          "type": "functor_decl",
+          "named": true
+        },
+        {
+          "type": "import_decl",
+          "named": true
+        },
+        {
+          "type": "interface_decl",
+          "named": true
+        },
+        {
+          "type": "local_decl",
+          "named": true
+        },
+        {
+          "type": "module_decl",
+          "named": true
+        },
+        {
+          "type": "open_decl",
+          "named": true
+        },
+        {
+          "type": "signature_decl",
+          "named": true
+        },
+        {
+          "type": "structure_decl",
+          "named": true
+        },
+        {
+          "type": "type_decl",
+          "named": true
+        },
+        {
+          "type": "val_decl",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "case_exp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "app_exp",
+          "named": true
+        },
+        {
+          "type": "case_exp",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "collection_exp",
+          "named": true
+        },
+        {
+          "type": "deref_exp",
+          "named": true
+        },
+        {
+          "type": "fn_exp",
+          "named": true
+        },
+        {
+          "type": "handle_exp",
+          "named": true
+        },
+        {
+          "type": "hole_exp",
+          "named": true
+        },
+        {
+          "type": "if_exp",
+          "named": true
+        },
+        {
+          "type": "infix_exp",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "interpolated_string",
+          "named": true
+        },
+        {
+          "type": "let_exp",
+          "named": true
+        },
+        {
+          "type": "list_exp",
+          "named": true
+        },
+        {
+          "type": "match",
+          "named": true
+        },
+        {
+          "type": "multiline_string",
+          "named": true
+        },
+        {
+          "type": "named_arg_exp",
+          "named": true
+        },
+        {
+          "type": "op_exp",
+          "named": true
+        },
+        {
+          "type": "paren_exp",
+          "named": true
+        },
+        {
+          "type": "perform_exp",
+          "named": true
+        },
+        {
+          "type": "raise_exp",
+          "named": true
+        },
+        {
+          "type": "raw_string",
+          "named": true
+        },
+        {
+          "type": "real_literal",
+          "named": true
+        },
+        {
+          "type": "record_exp",
+          "named": true
+        },
+        {
+          "type": "record_selector",
+          "named": true
+        },
+        {
+          "type": "resume_exp",
+          "named": true
+        },
+        {
+          "type": "sequence_exp",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_exp",
+          "named": true
+        },
+        {
+          "type": "typed_exp",
+          "named": true
+        },
+        {
+          "type": "unit_exp",
+          "named": true
+        },
+        {
+          "type": "vid_exp",
+          "named": true
+        },
+        {
+          "type": "while_exp",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "char_literal",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "char_content",
+          "named": true
+        },
+        {
+          "type": "escape_sequence",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "collection_exp",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "identifier",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "app_exp",
+          "named": true
+        },
+        {
+          "type": "case_exp",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "collection_exp",
+          "named": true
+        },
+        {
+          "type": "deref_exp",
+          "named": true
+        },
+        {
+          "type": "fn_exp",
+          "named": true
+        },
+        {
+          "type": "handle_exp",
+          "named": true
+        },
+        {
+          "type": "hole_exp",
+          "named": true
+        },
+        {
+          "type": "if_exp",
+          "named": true
+        },
+        {
+          "type": "infix_exp",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "interpolated_string",
+          "named": true
+        },
+        {
+          "type": "let_exp",
+          "named": true
+        },
+        {
+          "type": "list_exp",
+          "named": true
+        },
+        {
+          "type": "multiline_string",
+          "named": true
+        },
+        {
+          "type": "named_arg_exp",
+          "named": true
+        },
+        {
+          "type": "op_exp",
+          "named": true
+        },
+        {
+          "type": "paren_exp",
+          "named": true
+        },
+        {
+          "type": "perform_exp",
+          "named": true
+        },
+        {
+          "type": "raise_exp",
+          "named": true
+        },
+        {
+          "type": "raw_string",
+          "named": true
+        },
+        {
+          "type": "real_literal",
+          "named": true
+        },
+        {
+          "type": "record_exp",
+          "named": true
+        },
+        {
+          "type": "record_selector",
+          "named": true
+        },
+        {
+          "type": "resume_exp",
+          "named": true
+        },
+        {
+          "type": "sequence_exp",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_exp",
+          "named": true
+        },
+        {
+          "type": "typed_exp",
+          "named": true
+        },
+        {
+          "type": "unit_exp",
+          "named": true
+        },
+        {
+          "type": "vid_exp",
+          "named": true
+        },
+        {
+          "type": "while_exp",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "conbind",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "identifier",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "fun_ty",
+          "named": true
+        },
+        {
+          "type": "paren_ty",
+          "named": true
+        },
+        {
+          "type": "record_ty",
+          "named": true
+        },
+        {
+          "type": "tuple_ty",
+          "named": true
+        },
+        {
+          "type": "tycon",
+          "named": true
+        },
+        {
+          "type": "tyvar",
+          "named": true
+        },
+        {
+          "type": "wildcard_ty",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "datatype_decl",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "datbind",
+          "named": true
+        },
+        {
+          "type": "typbind",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "datatype_repl",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "longid",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "datatype_repl_spec",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "longid",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "datatype_spec",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "conbind",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "tyvar_seq",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "datbind",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "conbind",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "tyvar_seq",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "deref_exp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "collection_exp",
+          "named": true
+        },
+        {
+          "type": "deref_exp",
+          "named": true
+        },
+        {
+          "type": "hole_exp",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "interpolated_string",
+          "named": true
+        },
+        {
+          "type": "let_exp",
+          "named": true
+        },
+        {
+          "type": "list_exp",
+          "named": true
+        },
+        {
+          "type": "multiline_string",
+          "named": true
+        },
+        {
+          "type": "named_arg_exp",
+          "named": true
+        },
+        {
+          "type": "op_exp",
+          "named": true
+        },
+        {
+          "type": "paren_exp",
+          "named": true
+        },
+        {
+          "type": "raw_string",
+          "named": true
+        },
+        {
+          "type": "real_literal",
+          "named": true
+        },
+        {
+          "type": "record_exp",
+          "named": true
+        },
+        {
+          "type": "record_selector",
+          "named": true
+        },
+        {
+          "type": "sequence_exp",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_exp",
+          "named": true
+        },
+        {
+          "type": "unit_exp",
+          "named": true
+        },
+        {
+          "type": "vid_exp",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "effect_annotation",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "effect_row",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "effect_decl",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "op_decl",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "effect_name",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "identifier",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "effect_row",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "effect_name",
+          "named": true
+        },
+        {
+          "type": "tyvar",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "eqtype_spec",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "tyvar_seq",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "exbind",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "fun_ty",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "paren_ty",
+          "named": true
+        },
+        {
+          "type": "record_ty",
+          "named": true
+        },
+        {
+          "type": "tuple_ty",
+          "named": true
+        },
+        {
+          "type": "tycon",
+          "named": true
+        },
+        {
+          "type": "tyvar",
+          "named": true
+        },
+        {
+          "type": "wildcard_ty",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "exception_decl",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "exbind",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "longid",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "exception_spec",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "fun_ty",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "paren_ty",
+          "named": true
+        },
+        {
+          "type": "record_ty",
+          "named": true
+        },
+        {
+          "type": "tuple_ty",
+          "named": true
+        },
+        {
+          "type": "tycon",
+          "named": true
+        },
+        {
+          "type": "tyvar",
+          "named": true
+        },
+        {
+          "type": "wildcard_ty",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "export_decl",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "identifier",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "field_bind",
+    "named": true,
+    "fields": {
+      "label": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "identifier",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "app_exp",
+          "named": true
+        },
+        {
+          "type": "case_exp",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "collection_exp",
+          "named": true
+        },
+        {
+          "type": "deref_exp",
+          "named": true
+        },
+        {
+          "type": "fn_exp",
+          "named": true
+        },
+        {
+          "type": "handle_exp",
+          "named": true
+        },
+        {
+          "type": "hole_exp",
+          "named": true
+        },
+        {
+          "type": "if_exp",
+          "named": true
+        },
+        {
+          "type": "infix_exp",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "interpolated_string",
+          "named": true
+        },
+        {
+          "type": "let_exp",
+          "named": true
+        },
+        {
+          "type": "list_exp",
+          "named": true
+        },
+        {
+          "type": "multiline_string",
+          "named": true
+        },
+        {
+          "type": "named_arg_exp",
+          "named": true
+        },
+        {
+          "type": "op_exp",
+          "named": true
+        },
+        {
+          "type": "paren_exp",
+          "named": true
+        },
+        {
+          "type": "perform_exp",
+          "named": true
+        },
+        {
+          "type": "raise_exp",
+          "named": true
+        },
+        {
+          "type": "raw_string",
+          "named": true
+        },
+        {
+          "type": "real_literal",
+          "named": true
+        },
+        {
+          "type": "record_exp",
+          "named": true
+        },
+        {
+          "type": "record_selector",
+          "named": true
+        },
+        {
+          "type": "resume_exp",
+          "named": true
+        },
+        {
+          "type": "sequence_exp",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_exp",
+          "named": true
+        },
+        {
+          "type": "typed_exp",
+          "named": true
+        },
+        {
+          "type": "unit_exp",
+          "named": true
+        },
+        {
+          "type": "vid_exp",
+          "named": true
+        },
+        {
+          "type": "while_exp",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "field_pattern",
+    "named": true,
+    "fields": {
+      "label": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "integer_literal",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "app_pat",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "fun_ty",
+          "named": true
+        },
+        {
+          "type": "hole_pat",
+          "named": true
+        },
+        {
+          "type": "infix_pat",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "layered_pat",
+          "named": true
+        },
+        {
+          "type": "list_pat",
+          "named": true
+        },
+        {
+          "type": "op_pat",
+          "named": true
+        },
+        {
+          "type": "or_pat",
+          "named": true
+        },
+        {
+          "type": "paren_pat",
+          "named": true
+        },
+        {
+          "type": "paren_ty",
+          "named": true
+        },
+        {
+          "type": "record_pat",
+          "named": true
+        },
+        {
+          "type": "record_ty",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_pat",
+          "named": true
+        },
+        {
+          "type": "tuple_ty",
+          "named": true
+        },
+        {
+          "type": "tycon",
+          "named": true
+        },
+        {
+          "type": "typed_pat",
+          "named": true
+        },
+        {
+          "type": "tyvar",
+          "named": true
+        },
+        {
+          "type": "unit_pat",
+          "named": true
+        },
+        {
+          "type": "vid_pat",
+          "named": true
+        },
+        {
+          "type": "wildcard_pat",
+          "named": true
+        },
+        {
+          "type": "wildcard_ty",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "fixity_decl",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "symbolic_identifier",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "fn_exp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "match",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "fun_clause",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "symbolic_identifier",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "app_exp",
+          "named": true
+        },
+        {
+          "type": "case_exp",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "collection_exp",
+          "named": true
+        },
+        {
+          "type": "deref_exp",
+          "named": true
+        },
+        {
+          "type": "effect_annotation",
+          "named": true
+        },
+        {
+          "type": "fn_exp",
+          "named": true
+        },
+        {
+          "type": "fun_ty",
+          "named": true
+        },
+        {
+          "type": "handle_exp",
+          "named": true
+        },
+        {
+          "type": "hole_exp",
+          "named": true
+        },
+        {
+          "type": "hole_pat",
+          "named": true
+        },
+        {
+          "type": "if_exp",
+          "named": true
+        },
+        {
+          "type": "infix_exp",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "interpolated_string",
+          "named": true
+        },
+        {
+          "type": "let_exp",
+          "named": true
+        },
+        {
+          "type": "list_exp",
+          "named": true
+        },
+        {
+          "type": "list_pat",
+          "named": true
+        },
+        {
+          "type": "multiline_string",
+          "named": true
+        },
+        {
+          "type": "named_arg_exp",
+          "named": true
+        },
+        {
+          "type": "op_exp",
+          "named": true
+        },
+        {
+          "type": "op_pat",
+          "named": true
+        },
+        {
+          "type": "paren_exp",
+          "named": true
+        },
+        {
+          "type": "paren_pat",
+          "named": true
+        },
+        {
+          "type": "paren_ty",
+          "named": true
+        },
+        {
+          "type": "perform_exp",
+          "named": true
+        },
+        {
+          "type": "raise_exp",
+          "named": true
+        },
+        {
+          "type": "raw_string",
+          "named": true
+        },
+        {
+          "type": "real_literal",
+          "named": true
+        },
+        {
+          "type": "record_exp",
+          "named": true
+        },
+        {
+          "type": "record_pat",
+          "named": true
+        },
+        {
+          "type": "record_selector",
+          "named": true
+        },
+        {
+          "type": "record_ty",
+          "named": true
+        },
+        {
+          "type": "resume_exp",
+          "named": true
+        },
+        {
+          "type": "sequence_exp",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_exp",
+          "named": true
+        },
+        {
+          "type": "tuple_pat",
+          "named": true
+        },
+        {
+          "type": "tuple_ty",
+          "named": true
+        },
+        {
+          "type": "tycon",
+          "named": true
+        },
+        {
+          "type": "typed_exp",
+          "named": true
+        },
+        {
+          "type": "tyvar",
+          "named": true
+        },
+        {
+          "type": "unit_exp",
+          "named": true
+        },
+        {
+          "type": "unit_pat",
+          "named": true
+        },
+        {
+          "type": "vid_exp",
+          "named": true
+        },
+        {
+          "type": "vid_pat",
+          "named": true
+        },
+        {
+          "type": "while_exp",
+          "named": true
+        },
+        {
+          "type": "wildcard_pat",
+          "named": true
+        },
+        {
+          "type": "wildcard_ty",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "fun_decl",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "funbind",
+          "named": true
+        },
+        {
+          "type": "tyvar_seq",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "fun_ty",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "effect_annotation",
+          "named": true
+        },
+        {
+          "type": "fun_ty",
+          "named": true
+        },
+        {
+          "type": "paren_ty",
+          "named": true
+        },
+        {
+          "type": "record_ty",
+          "named": true
+        },
+        {
+          "type": "tuple_ty",
+          "named": true
+        },
+        {
+          "type": "tycon",
+          "named": true
+        },
+        {
+          "type": "tyvar",
+          "named": true
+        },
+        {
+          "type": "wildcard_ty",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "funbind",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "fun_clause",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "functor_app_strexp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "ascription_strexp",
+          "named": true
+        },
+        {
+          "type": "begin_strexp",
+          "named": true
+        },
+        {
+          "type": "functor_app_strexp",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "let_strexp",
+          "named": true
+        },
+        {
+          "type": "longid",
+          "named": true
+        },
+        {
+          "type": "opaque_ascription_strexp",
+          "named": true
+        },
+        {
+          "type": "struct_strexp",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "functor_decl",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "functorbind",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "functorbind",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "identifier",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "ascription_strexp",
+          "named": true
+        },
+        {
+          "type": "begin_strexp",
+          "named": true
+        },
+        {
+          "type": "functor_app_strexp",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "let_strexp",
+          "named": true
+        },
+        {
+          "type": "longid",
+          "named": true
+        },
+        {
+          "type": "opaque_ascription_strexp",
+          "named": true
+        },
+        {
+          "type": "sig_sigexp",
+          "named": true
+        },
+        {
+          "type": "struct_strexp",
+          "named": true
+        },
+        {
+          "type": "where_type_sigexp",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "handle_exp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "app_exp",
+          "named": true
+        },
+        {
+          "type": "case_exp",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "collection_exp",
+          "named": true
+        },
+        {
+          "type": "deref_exp",
+          "named": true
+        },
+        {
+          "type": "effect_annotation",
+          "named": true
+        },
+        {
+          "type": "fn_exp",
+          "named": true
+        },
+        {
+          "type": "handle_exp",
+          "named": true
+        },
+        {
+          "type": "handler_match",
+          "named": true
+        },
+        {
+          "type": "hole_exp",
+          "named": true
+        },
+        {
+          "type": "if_exp",
+          "named": true
+        },
+        {
+          "type": "infix_exp",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "interpolated_string",
+          "named": true
+        },
+        {
+          "type": "let_exp",
+          "named": true
+        },
+        {
+          "type": "list_exp",
+          "named": true
+        },
+        {
+          "type": "multiline_string",
+          "named": true
+        },
+        {
+          "type": "named_arg_exp",
+          "named": true
+        },
+        {
+          "type": "op_exp",
+          "named": true
+        },
+        {
+          "type": "paren_exp",
+          "named": true
+        },
+        {
+          "type": "perform_exp",
+          "named": true
+        },
+        {
+          "type": "raise_exp",
+          "named": true
+        },
+        {
+          "type": "raw_string",
+          "named": true
+        },
+        {
+          "type": "real_literal",
+          "named": true
+        },
+        {
+          "type": "record_exp",
+          "named": true
+        },
+        {
+          "type": "record_selector",
+          "named": true
+        },
+        {
+          "type": "resume_exp",
+          "named": true
+        },
+        {
+          "type": "sequence_exp",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_exp",
+          "named": true
+        },
+        {
+          "type": "typed_exp",
+          "named": true
+        },
+        {
+          "type": "unit_exp",
+          "named": true
+        },
+        {
+          "type": "vid_exp",
+          "named": true
+        },
+        {
+          "type": "while_exp",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "handler_arm",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "app_exp",
+          "named": true
+        },
+        {
+          "type": "app_pat",
+          "named": true
+        },
+        {
+          "type": "case_exp",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "collection_exp",
+          "named": true
+        },
+        {
+          "type": "deref_exp",
+          "named": true
+        },
+        {
+          "type": "fn_exp",
+          "named": true
+        },
+        {
+          "type": "handle_exp",
+          "named": true
+        },
+        {
+          "type": "hole_exp",
+          "named": true
+        },
+        {
+          "type": "hole_pat",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "if_exp",
+          "named": true
+        },
+        {
+          "type": "infix_exp",
+          "named": true
+        },
+        {
+          "type": "infix_pat",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "interpolated_string",
+          "named": true
+        },
+        {
+          "type": "layered_pat",
+          "named": true
+        },
+        {
+          "type": "let_exp",
+          "named": true
+        },
+        {
+          "type": "list_exp",
+          "named": true
+        },
+        {
+          "type": "list_pat",
+          "named": true
+        },
+        {
+          "type": "multiline_string",
+          "named": true
+        },
+        {
+          "type": "named_arg_exp",
+          "named": true
+        },
+        {
+          "type": "op_exp",
+          "named": true
+        },
+        {
+          "type": "op_pat",
+          "named": true
+        },
+        {
+          "type": "or_pat",
+          "named": true
+        },
+        {
+          "type": "paren_exp",
+          "named": true
+        },
+        {
+          "type": "paren_pat",
+          "named": true
+        },
+        {
+          "type": "perform_exp",
+          "named": true
+        },
+        {
+          "type": "raise_exp",
+          "named": true
+        },
+        {
+          "type": "raw_string",
+          "named": true
+        },
+        {
+          "type": "real_literal",
+          "named": true
+        },
+        {
+          "type": "record_exp",
+          "named": true
+        },
+        {
+          "type": "record_pat",
+          "named": true
+        },
+        {
+          "type": "record_selector",
+          "named": true
+        },
+        {
+          "type": "resume_exp",
+          "named": true
+        },
+        {
+          "type": "sequence_exp",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_exp",
+          "named": true
+        },
+        {
+          "type": "tuple_pat",
+          "named": true
+        },
+        {
+          "type": "typed_exp",
+          "named": true
+        },
+        {
+          "type": "typed_pat",
+          "named": true
+        },
+        {
+          "type": "unit_exp",
+          "named": true
+        },
+        {
+          "type": "unit_pat",
+          "named": true
+        },
+        {
+          "type": "vid_exp",
+          "named": true
+        },
+        {
+          "type": "vid_pat",
+          "named": true
+        },
+        {
+          "type": "while_exp",
+          "named": true
+        },
+        {
+          "type": "wildcard_pat",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "handler_match",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "handler_arm",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "hole_exp",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "hole_pat",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "if_exp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "app_exp",
+          "named": true
+        },
+        {
+          "type": "case_exp",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "collection_exp",
+          "named": true
+        },
+        {
+          "type": "deref_exp",
+          "named": true
+        },
+        {
+          "type": "fn_exp",
+          "named": true
+        },
+        {
+          "type": "handle_exp",
+          "named": true
+        },
+        {
+          "type": "hole_exp",
+          "named": true
+        },
+        {
+          "type": "if_exp",
+          "named": true
+        },
+        {
+          "type": "infix_exp",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "interpolated_string",
+          "named": true
+        },
+        {
+          "type": "let_exp",
+          "named": true
+        },
+        {
+          "type": "list_exp",
+          "named": true
+        },
+        {
+          "type": "multiline_string",
+          "named": true
+        },
+        {
+          "type": "named_arg_exp",
+          "named": true
+        },
+        {
+          "type": "op_exp",
+          "named": true
+        },
+        {
+          "type": "paren_exp",
+          "named": true
+        },
+        {
+          "type": "perform_exp",
+          "named": true
+        },
+        {
+          "type": "raise_exp",
+          "named": true
+        },
+        {
+          "type": "raw_string",
+          "named": true
+        },
+        {
+          "type": "real_literal",
+          "named": true
+        },
+        {
+          "type": "record_exp",
+          "named": true
+        },
+        {
+          "type": "record_selector",
+          "named": true
+        },
+        {
+          "type": "resume_exp",
+          "named": true
+        },
+        {
+          "type": "sequence_exp",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_exp",
+          "named": true
+        },
+        {
+          "type": "typed_exp",
+          "named": true
+        },
+        {
+          "type": "unit_exp",
+          "named": true
+        },
+        {
+          "type": "vid_exp",
+          "named": true
+        },
+        {
+          "type": "while_exp",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "import_decl",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "identifier",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "include_spec",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "sig_sigexp",
+          "named": true
+        },
+        {
+          "type": "where_type_sigexp",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "infix_exp",
+    "named": true,
+    "fields": {
+      "operator": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "operator",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "app_exp",
+          "named": true
+        },
+        {
+          "type": "case_exp",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "collection_exp",
+          "named": true
+        },
+        {
+          "type": "deref_exp",
+          "named": true
+        },
+        {
+          "type": "fn_exp",
+          "named": true
+        },
+        {
+          "type": "handle_exp",
+          "named": true
+        },
+        {
+          "type": "hole_exp",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "if_exp",
+          "named": true
+        },
+        {
+          "type": "infix_exp",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "interpolated_string",
+          "named": true
+        },
+        {
+          "type": "let_exp",
+          "named": true
+        },
+        {
+          "type": "list_exp",
+          "named": true
+        },
+        {
+          "type": "match",
+          "named": true
+        },
+        {
+          "type": "multiline_string",
+          "named": true
+        },
+        {
+          "type": "named_arg_exp",
+          "named": true
+        },
+        {
+          "type": "op_exp",
+          "named": true
+        },
+        {
+          "type": "paren_exp",
+          "named": true
+        },
+        {
+          "type": "perform_exp",
+          "named": true
+        },
+        {
+          "type": "raise_exp",
+          "named": true
+        },
+        {
+          "type": "raw_string",
+          "named": true
+        },
+        {
+          "type": "real_literal",
+          "named": true
+        },
+        {
+          "type": "record_exp",
+          "named": true
+        },
+        {
+          "type": "record_selector",
+          "named": true
+        },
+        {
+          "type": "resume_exp",
+          "named": true
+        },
+        {
+          "type": "sequence_exp",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_exp",
+          "named": true
+        },
+        {
+          "type": "typed_exp",
+          "named": true
+        },
+        {
+          "type": "unit_exp",
+          "named": true
+        },
+        {
+          "type": "vid_exp",
+          "named": true
+        },
+        {
+          "type": "while_exp",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "infix_pat",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "app_pat",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "hole_pat",
+          "named": true
+        },
+        {
+          "type": "infix_pat",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "layered_pat",
+          "named": true
+        },
+        {
+          "type": "list_pat",
+          "named": true
+        },
+        {
+          "type": "op_pat",
+          "named": true
+        },
+        {
+          "type": "or_pat",
+          "named": true
+        },
+        {
+          "type": "paren_pat",
+          "named": true
+        },
+        {
+          "type": "record_pat",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_pat",
+          "named": true
+        },
+        {
+          "type": "typed_pat",
+          "named": true
+        },
+        {
+          "type": "unit_pat",
+          "named": true
+        },
+        {
+          "type": "vid_pat",
+          "named": true
+        },
+        {
+          "type": "wildcard_pat",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "interface_decl",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "identifier",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "sig_sigexp",
+          "named": true
+        },
+        {
+          "type": "where_type_sigexp",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "interpolated_string",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "interpolated_string_content",
+          "named": true
+        },
+        {
+          "type": "interpolation",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "interpolation",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "app_exp",
+          "named": true
+        },
+        {
+          "type": "case_exp",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "collection_exp",
+          "named": true
+        },
+        {
+          "type": "deref_exp",
+          "named": true
+        },
+        {
+          "type": "fn_exp",
+          "named": true
+        },
+        {
+          "type": "handle_exp",
+          "named": true
+        },
+        {
+          "type": "hole_exp",
+          "named": true
+        },
+        {
+          "type": "if_exp",
+          "named": true
+        },
+        {
+          "type": "infix_exp",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "interpolated_string",
+          "named": true
+        },
+        {
+          "type": "let_exp",
+          "named": true
+        },
+        {
+          "type": "list_exp",
+          "named": true
+        },
+        {
+          "type": "multiline_string",
+          "named": true
+        },
+        {
+          "type": "named_arg_exp",
+          "named": true
+        },
+        {
+          "type": "op_exp",
+          "named": true
+        },
+        {
+          "type": "paren_exp",
+          "named": true
+        },
+        {
+          "type": "perform_exp",
+          "named": true
+        },
+        {
+          "type": "raise_exp",
+          "named": true
+        },
+        {
+          "type": "raw_string",
+          "named": true
+        },
+        {
+          "type": "real_literal",
+          "named": true
+        },
+        {
+          "type": "record_exp",
+          "named": true
+        },
+        {
+          "type": "record_selector",
+          "named": true
+        },
+        {
+          "type": "resume_exp",
+          "named": true
+        },
+        {
+          "type": "sequence_exp",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_exp",
+          "named": true
+        },
+        {
+          "type": "typed_exp",
+          "named": true
+        },
+        {
+          "type": "unit_exp",
+          "named": true
+        },
+        {
+          "type": "vid_exp",
+          "named": true
+        },
+        {
+          "type": "while_exp",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "layered_pat",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "app_pat",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "hole_pat",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "infix_pat",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "layered_pat",
+          "named": true
+        },
+        {
+          "type": "list_pat",
+          "named": true
+        },
+        {
+          "type": "op_pat",
+          "named": true
+        },
+        {
+          "type": "or_pat",
+          "named": true
+        },
+        {
+          "type": "paren_pat",
+          "named": true
+        },
+        {
+          "type": "record_pat",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_pat",
+          "named": true
+        },
+        {
+          "type": "typed_pat",
+          "named": true
+        },
+        {
+          "type": "unit_pat",
+          "named": true
+        },
+        {
+          "type": "vid_pat",
+          "named": true
+        },
+        {
+          "type": "wildcard_pat",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "let_exp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "abstype_decl",
+          "named": true
+        },
+        {
+          "type": "annotated_decl",
+          "named": true
+        },
+        {
+          "type": "app_exp",
+          "named": true
+        },
+        {
+          "type": "case_exp",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "collection_exp",
+          "named": true
+        },
+        {
+          "type": "datatype_decl",
+          "named": true
+        },
+        {
+          "type": "datatype_repl",
+          "named": true
+        },
+        {
+          "type": "deref_exp",
+          "named": true
+        },
+        {
+          "type": "effect_decl",
+          "named": true
+        },
+        {
+          "type": "exception_decl",
+          "named": true
+        },
+        {
+          "type": "export_decl",
+          "named": true
+        },
+        {
+          "type": "fixity_decl",
+          "named": true
+        },
+        {
+          "type": "fn_exp",
+          "named": true
+        },
+        {
+          "type": "fun_decl",
+          "named": true
+        },
+        {
+          "type": "functor_decl",
+          "named": true
+        },
+        {
+          "type": "handle_exp",
+          "named": true
+        },
+        {
+          "type": "hole_exp",
+          "named": true
+        },
+        {
+          "type": "if_exp",
+          "named": true
+        },
+        {
+          "type": "import_decl",
+          "named": true
+        },
+        {
+          "type": "infix_exp",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "interface_decl",
+          "named": true
+        },
+        {
+          "type": "interpolated_string",
+          "named": true
+        },
+        {
+          "type": "let_exp",
+          "named": true
+        },
+        {
+          "type": "list_exp",
+          "named": true
+        },
+        {
+          "type": "local_decl",
+          "named": true
+        },
+        {
+          "type": "module_decl",
+          "named": true
+        },
+        {
+          "type": "multiline_string",
+          "named": true
+        },
+        {
+          "type": "named_arg_exp",
+          "named": true
+        },
+        {
+          "type": "op_exp",
+          "named": true
+        },
+        {
+          "type": "open_decl",
+          "named": true
+        },
+        {
+          "type": "paren_exp",
+          "named": true
+        },
+        {
+          "type": "perform_exp",
+          "named": true
+        },
+        {
+          "type": "raise_exp",
+          "named": true
+        },
+        {
+          "type": "raw_string",
+          "named": true
+        },
+        {
+          "type": "real_literal",
+          "named": true
+        },
+        {
+          "type": "record_exp",
+          "named": true
+        },
+        {
+          "type": "record_selector",
+          "named": true
+        },
+        {
+          "type": "resume_exp",
+          "named": true
+        },
+        {
+          "type": "sequence_exp",
+          "named": true
+        },
+        {
+          "type": "signature_decl",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "structure_decl",
+          "named": true
+        },
+        {
+          "type": "tuple_exp",
+          "named": true
+        },
+        {
+          "type": "type_decl",
+          "named": true
+        },
+        {
+          "type": "typed_exp",
+          "named": true
+        },
+        {
+          "type": "unit_exp",
+          "named": true
+        },
+        {
+          "type": "val_decl",
+          "named": true
+        },
+        {
+          "type": "vid_exp",
+          "named": true
+        },
+        {
+          "type": "while_exp",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "let_strexp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "abstype_decl",
+          "named": true
+        },
+        {
+          "type": "annotated_decl",
+          "named": true
+        },
+        {
+          "type": "ascription_strexp",
+          "named": true
+        },
+        {
+          "type": "begin_strexp",
+          "named": true
+        },
+        {
+          "type": "datatype_decl",
+          "named": true
+        },
+        {
+          "type": "datatype_repl",
+          "named": true
+        },
+        {
+          "type": "effect_decl",
+          "named": true
+        },
+        {
+          "type": "exception_decl",
+          "named": true
+        },
+        {
+          "type": "export_decl",
+          "named": true
+        },
+        {
+          "type": "fixity_decl",
+          "named": true
+        },
+        {
+          "type": "fun_decl",
+          "named": true
+        },
+        {
+          "type": "functor_app_strexp",
+          "named": true
+        },
+        {
+          "type": "functor_decl",
+          "named": true
+        },
+        {
+          "type": "import_decl",
+          "named": true
+        },
+        {
+          "type": "interface_decl",
+          "named": true
+        },
+        {
+          "type": "let_strexp",
+          "named": true
+        },
+        {
+          "type": "local_decl",
+          "named": true
+        },
+        {
+          "type": "longid",
+          "named": true
+        },
+        {
+          "type": "module_decl",
+          "named": true
+        },
+        {
+          "type": "opaque_ascription_strexp",
+          "named": true
+        },
+        {
+          "type": "open_decl",
+          "named": true
+        },
+        {
+          "type": "signature_decl",
+          "named": true
+        },
+        {
+          "type": "struct_strexp",
+          "named": true
+        },
+        {
+          "type": "structure_decl",
+          "named": true
+        },
+        {
+          "type": "type_decl",
+          "named": true
+        },
+        {
+          "type": "val_decl",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "list_exp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "app_exp",
+          "named": true
+        },
+        {
+          "type": "case_exp",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "collection_exp",
+          "named": true
+        },
+        {
+          "type": "deref_exp",
+          "named": true
+        },
+        {
+          "type": "fn_exp",
+          "named": true
+        },
+        {
+          "type": "handle_exp",
+          "named": true
+        },
+        {
+          "type": "hole_exp",
+          "named": true
+        },
+        {
+          "type": "if_exp",
+          "named": true
+        },
+        {
+          "type": "infix_exp",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "interpolated_string",
+          "named": true
+        },
+        {
+          "type": "let_exp",
+          "named": true
+        },
+        {
+          "type": "list_exp",
+          "named": true
+        },
+        {
+          "type": "multiline_string",
+          "named": true
+        },
+        {
+          "type": "named_arg_exp",
+          "named": true
+        },
+        {
+          "type": "op_exp",
+          "named": true
+        },
+        {
+          "type": "paren_exp",
+          "named": true
+        },
+        {
+          "type": "perform_exp",
+          "named": true
+        },
+        {
+          "type": "raise_exp",
+          "named": true
+        },
+        {
+          "type": "raw_string",
+          "named": true
+        },
+        {
+          "type": "real_literal",
+          "named": true
+        },
+        {
+          "type": "record_exp",
+          "named": true
+        },
+        {
+          "type": "record_selector",
+          "named": true
+        },
+        {
+          "type": "resume_exp",
+          "named": true
+        },
+        {
+          "type": "sequence_exp",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_exp",
+          "named": true
+        },
+        {
+          "type": "typed_exp",
+          "named": true
+        },
+        {
+          "type": "unit_exp",
+          "named": true
+        },
+        {
+          "type": "vid_exp",
+          "named": true
+        },
+        {
+          "type": "while_exp",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "list_pat",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "app_pat",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "hole_pat",
+          "named": true
+        },
+        {
+          "type": "infix_pat",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "layered_pat",
+          "named": true
+        },
+        {
+          "type": "list_pat",
+          "named": true
+        },
+        {
+          "type": "op_pat",
+          "named": true
+        },
+        {
+          "type": "or_pat",
+          "named": true
+        },
+        {
+          "type": "paren_pat",
+          "named": true
+        },
+        {
+          "type": "record_pat",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_pat",
+          "named": true
+        },
+        {
+          "type": "typed_pat",
+          "named": true
+        },
+        {
+          "type": "unit_pat",
+          "named": true
+        },
+        {
+          "type": "vid_pat",
+          "named": true
+        },
+        {
+          "type": "wildcard_pat",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "local_decl",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "abstype_decl",
+          "named": true
+        },
+        {
+          "type": "annotated_decl",
+          "named": true
+        },
+        {
+          "type": "datatype_decl",
+          "named": true
+        },
+        {
+          "type": "datatype_repl",
+          "named": true
+        },
+        {
+          "type": "effect_decl",
+          "named": true
+        },
+        {
+          "type": "exception_decl",
+          "named": true
+        },
+        {
+          "type": "export_decl",
+          "named": true
+        },
+        {
+          "type": "fixity_decl",
+          "named": true
+        },
+        {
+          "type": "fun_decl",
+          "named": true
+        },
+        {
+          "type": "functor_decl",
+          "named": true
+        },
+        {
+          "type": "import_decl",
+          "named": true
+        },
+        {
+          "type": "interface_decl",
+          "named": true
+        },
+        {
+          "type": "local_decl",
+          "named": true
+        },
+        {
+          "type": "module_decl",
+          "named": true
+        },
+        {
+          "type": "open_decl",
+          "named": true
+        },
+        {
+          "type": "signature_decl",
+          "named": true
+        },
+        {
+          "type": "structure_decl",
+          "named": true
+        },
+        {
+          "type": "type_decl",
+          "named": true
+        },
+        {
+          "type": "val_decl",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "longid",
+    "named": true,
+    "fields": {
+      "module": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "identifier",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "identifier",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "match",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "match_arm",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "match_arm",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "app_exp",
+          "named": true
+        },
+        {
+          "type": "app_pat",
+          "named": true
+        },
+        {
+          "type": "case_exp",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "collection_exp",
+          "named": true
+        },
+        {
+          "type": "deref_exp",
+          "named": true
+        },
+        {
+          "type": "fn_exp",
+          "named": true
+        },
+        {
+          "type": "handle_exp",
+          "named": true
+        },
+        {
+          "type": "hole_exp",
+          "named": true
+        },
+        {
+          "type": "hole_pat",
+          "named": true
+        },
+        {
+          "type": "if_exp",
+          "named": true
+        },
+        {
+          "type": "infix_exp",
+          "named": true
+        },
+        {
+          "type": "infix_pat",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "interpolated_string",
+          "named": true
+        },
+        {
+          "type": "layered_pat",
+          "named": true
+        },
+        {
+          "type": "let_exp",
+          "named": true
+        },
+        {
+          "type": "list_exp",
+          "named": true
+        },
+        {
+          "type": "list_pat",
+          "named": true
+        },
+        {
+          "type": "multiline_string",
+          "named": true
+        },
+        {
+          "type": "named_arg_exp",
+          "named": true
+        },
+        {
+          "type": "op_exp",
+          "named": true
+        },
+        {
+          "type": "op_pat",
+          "named": true
+        },
+        {
+          "type": "or_pat",
+          "named": true
+        },
+        {
+          "type": "paren_exp",
+          "named": true
+        },
+        {
+          "type": "paren_pat",
+          "named": true
+        },
+        {
+          "type": "perform_exp",
+          "named": true
+        },
+        {
+          "type": "raise_exp",
+          "named": true
+        },
+        {
+          "type": "raw_string",
+          "named": true
+        },
+        {
+          "type": "real_literal",
+          "named": true
+        },
+        {
+          "type": "record_exp",
+          "named": true
+        },
+        {
+          "type": "record_pat",
+          "named": true
+        },
+        {
+          "type": "record_selector",
+          "named": true
+        },
+        {
+          "type": "resume_exp",
+          "named": true
+        },
+        {
+          "type": "sequence_exp",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_exp",
+          "named": true
+        },
+        {
+          "type": "tuple_pat",
+          "named": true
+        },
+        {
+          "type": "typed_exp",
+          "named": true
+        },
+        {
+          "type": "typed_pat",
+          "named": true
+        },
+        {
+          "type": "unit_exp",
+          "named": true
+        },
+        {
+          "type": "unit_pat",
+          "named": true
+        },
+        {
+          "type": "vid_exp",
+          "named": true
+        },
+        {
+          "type": "vid_pat",
+          "named": true
+        },
+        {
+          "type": "while_exp",
+          "named": true
+        },
+        {
+          "type": "wildcard_pat",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "module_decl",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "identifier",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "ascription_strexp",
+          "named": true
+        },
+        {
+          "type": "begin_strexp",
+          "named": true
+        },
+        {
+          "type": "functor_app_strexp",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "let_strexp",
+          "named": true
+        },
+        {
+          "type": "longid",
+          "named": true
+        },
+        {
+          "type": "opaque_ascription_strexp",
+          "named": true
+        },
+        {
+          "type": "sig_sigexp",
+          "named": true
+        },
+        {
+          "type": "struct_strexp",
+          "named": true
+        },
+        {
+          "type": "where_type_sigexp",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "named_arg_exp",
+    "named": true,
+    "fields": {
+      "label": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "identifier",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "app_exp",
+          "named": true
+        },
+        {
+          "type": "case_exp",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "collection_exp",
+          "named": true
+        },
+        {
+          "type": "deref_exp",
+          "named": true
+        },
+        {
+          "type": "fn_exp",
+          "named": true
+        },
+        {
+          "type": "handle_exp",
+          "named": true
+        },
+        {
+          "type": "hole_exp",
+          "named": true
+        },
+        {
+          "type": "if_exp",
+          "named": true
+        },
+        {
+          "type": "infix_exp",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "interpolated_string",
+          "named": true
+        },
+        {
+          "type": "let_exp",
+          "named": true
+        },
+        {
+          "type": "list_exp",
+          "named": true
+        },
+        {
+          "type": "multiline_string",
+          "named": true
+        },
+        {
+          "type": "named_arg_exp",
+          "named": true
+        },
+        {
+          "type": "op_exp",
+          "named": true
+        },
+        {
+          "type": "paren_exp",
+          "named": true
+        },
+        {
+          "type": "perform_exp",
+          "named": true
+        },
+        {
+          "type": "raise_exp",
+          "named": true
+        },
+        {
+          "type": "raw_string",
+          "named": true
+        },
+        {
+          "type": "real_literal",
+          "named": true
+        },
+        {
+          "type": "record_exp",
+          "named": true
+        },
+        {
+          "type": "record_selector",
+          "named": true
+        },
+        {
+          "type": "resume_exp",
+          "named": true
+        },
+        {
+          "type": "sequence_exp",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_exp",
+          "named": true
+        },
+        {
+          "type": "typed_exp",
+          "named": true
+        },
+        {
+          "type": "unit_exp",
+          "named": true
+        },
+        {
+          "type": "vid_exp",
+          "named": true
+        },
+        {
+          "type": "while_exp",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "op_decl",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "fun_ty",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "paren_ty",
+          "named": true
+        },
+        {
+          "type": "record_ty",
+          "named": true
+        },
+        {
+          "type": "tuple_ty",
+          "named": true
+        },
+        {
+          "type": "tycon",
+          "named": true
+        },
+        {
+          "type": "tyvar",
+          "named": true
+        },
+        {
+          "type": "wildcard_ty",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "op_exp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "symbolic_identifier",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "op_pat",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "symbolic_identifier",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "opaque_ascription_strexp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "ascription_strexp",
+          "named": true
+        },
+        {
+          "type": "begin_strexp",
+          "named": true
+        },
+        {
+          "type": "functor_app_strexp",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "let_strexp",
+          "named": true
+        },
+        {
+          "type": "longid",
+          "named": true
+        },
+        {
+          "type": "opaque_ascription_strexp",
+          "named": true
+        },
+        {
+          "type": "sig_sigexp",
+          "named": true
+        },
+        {
+          "type": "struct_strexp",
+          "named": true
+        },
+        {
+          "type": "where_type_sigexp",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "open_decl",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "longid",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "or_pat",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "app_pat",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "hole_pat",
+          "named": true
+        },
+        {
+          "type": "infix_pat",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "layered_pat",
+          "named": true
+        },
+        {
+          "type": "list_pat",
+          "named": true
+        },
+        {
+          "type": "op_pat",
+          "named": true
+        },
+        {
+          "type": "or_pat",
+          "named": true
+        },
+        {
+          "type": "paren_pat",
+          "named": true
+        },
+        {
+          "type": "record_pat",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_pat",
+          "named": true
+        },
+        {
+          "type": "typed_pat",
+          "named": true
+        },
+        {
+          "type": "unit_pat",
+          "named": true
+        },
+        {
+          "type": "vid_pat",
+          "named": true
+        },
+        {
+          "type": "wildcard_pat",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "paren_exp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "app_exp",
+          "named": true
+        },
+        {
+          "type": "case_exp",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "collection_exp",
+          "named": true
+        },
+        {
+          "type": "deref_exp",
+          "named": true
+        },
+        {
+          "type": "fn_exp",
+          "named": true
+        },
+        {
+          "type": "handle_exp",
+          "named": true
+        },
+        {
+          "type": "hole_exp",
+          "named": true
+        },
+        {
+          "type": "if_exp",
+          "named": true
+        },
+        {
+          "type": "infix_exp",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "interpolated_string",
+          "named": true
+        },
+        {
+          "type": "let_exp",
+          "named": true
+        },
+        {
+          "type": "list_exp",
+          "named": true
+        },
+        {
+          "type": "multiline_string",
+          "named": true
+        },
+        {
+          "type": "named_arg_exp",
+          "named": true
+        },
+        {
+          "type": "op_exp",
+          "named": true
+        },
+        {
+          "type": "paren_exp",
+          "named": true
+        },
+        {
+          "type": "perform_exp",
+          "named": true
+        },
+        {
+          "type": "raise_exp",
+          "named": true
+        },
+        {
+          "type": "raw_string",
+          "named": true
+        },
+        {
+          "type": "real_literal",
+          "named": true
+        },
+        {
+          "type": "record_exp",
+          "named": true
+        },
+        {
+          "type": "record_selector",
+          "named": true
+        },
+        {
+          "type": "resume_exp",
+          "named": true
+        },
+        {
+          "type": "sequence_exp",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_exp",
+          "named": true
+        },
+        {
+          "type": "typed_exp",
+          "named": true
+        },
+        {
+          "type": "unit_exp",
+          "named": true
+        },
+        {
+          "type": "vid_exp",
+          "named": true
+        },
+        {
+          "type": "while_exp",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "paren_pat",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "app_pat",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "hole_pat",
+          "named": true
+        },
+        {
+          "type": "infix_pat",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "layered_pat",
+          "named": true
+        },
+        {
+          "type": "list_pat",
+          "named": true
+        },
+        {
+          "type": "op_pat",
+          "named": true
+        },
+        {
+          "type": "or_pat",
+          "named": true
+        },
+        {
+          "type": "paren_pat",
+          "named": true
+        },
+        {
+          "type": "record_pat",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_pat",
+          "named": true
+        },
+        {
+          "type": "typed_pat",
+          "named": true
+        },
+        {
+          "type": "unit_pat",
+          "named": true
+        },
+        {
+          "type": "vid_pat",
+          "named": true
+        },
+        {
+          "type": "wildcard_pat",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "paren_ty",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "fun_ty",
+          "named": true
+        },
+        {
+          "type": "paren_ty",
+          "named": true
+        },
+        {
+          "type": "record_ty",
+          "named": true
+        },
+        {
+          "type": "tuple_ty",
+          "named": true
+        },
+        {
+          "type": "tycon",
+          "named": true
+        },
+        {
+          "type": "tyvar",
+          "named": true
+        },
+        {
+          "type": "wildcard_ty",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "perform_exp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "app_exp",
+          "named": true
+        },
+        {
+          "type": "case_exp",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "collection_exp",
+          "named": true
+        },
+        {
+          "type": "deref_exp",
+          "named": true
+        },
+        {
+          "type": "fn_exp",
+          "named": true
+        },
+        {
+          "type": "handle_exp",
+          "named": true
+        },
+        {
+          "type": "hole_exp",
+          "named": true
+        },
+        {
+          "type": "if_exp",
+          "named": true
+        },
+        {
+          "type": "infix_exp",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "interpolated_string",
+          "named": true
+        },
+        {
+          "type": "let_exp",
+          "named": true
+        },
+        {
+          "type": "list_exp",
+          "named": true
+        },
+        {
+          "type": "multiline_string",
+          "named": true
+        },
+        {
+          "type": "named_arg_exp",
+          "named": true
+        },
+        {
+          "type": "op_exp",
+          "named": true
+        },
+        {
+          "type": "paren_exp",
+          "named": true
+        },
+        {
+          "type": "perform_exp",
+          "named": true
+        },
+        {
+          "type": "raise_exp",
+          "named": true
+        },
+        {
+          "type": "raw_string",
+          "named": true
+        },
+        {
+          "type": "real_literal",
+          "named": true
+        },
+        {
+          "type": "record_exp",
+          "named": true
+        },
+        {
+          "type": "record_selector",
+          "named": true
+        },
+        {
+          "type": "resume_exp",
+          "named": true
+        },
+        {
+          "type": "sequence_exp",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_exp",
+          "named": true
+        },
+        {
+          "type": "typed_exp",
+          "named": true
+        },
+        {
+          "type": "unit_exp",
+          "named": true
+        },
+        {
+          "type": "vid_exp",
+          "named": true
+        },
+        {
+          "type": "while_exp",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "raise_exp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "app_exp",
+          "named": true
+        },
+        {
+          "type": "case_exp",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "collection_exp",
+          "named": true
+        },
+        {
+          "type": "deref_exp",
+          "named": true
+        },
+        {
+          "type": "fn_exp",
+          "named": true
+        },
+        {
+          "type": "handle_exp",
+          "named": true
+        },
+        {
+          "type": "hole_exp",
+          "named": true
+        },
+        {
+          "type": "if_exp",
+          "named": true
+        },
+        {
+          "type": "infix_exp",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "interpolated_string",
+          "named": true
+        },
+        {
+          "type": "let_exp",
+          "named": true
+        },
+        {
+          "type": "list_exp",
+          "named": true
+        },
+        {
+          "type": "multiline_string",
+          "named": true
+        },
+        {
+          "type": "named_arg_exp",
+          "named": true
+        },
+        {
+          "type": "op_exp",
+          "named": true
+        },
+        {
+          "type": "paren_exp",
+          "named": true
+        },
+        {
+          "type": "perform_exp",
+          "named": true
+        },
+        {
+          "type": "raise_exp",
+          "named": true
+        },
+        {
+          "type": "raw_string",
+          "named": true
+        },
+        {
+          "type": "real_literal",
+          "named": true
+        },
+        {
+          "type": "record_exp",
+          "named": true
+        },
+        {
+          "type": "record_selector",
+          "named": true
+        },
+        {
+          "type": "resume_exp",
+          "named": true
+        },
+        {
+          "type": "sequence_exp",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_exp",
+          "named": true
+        },
+        {
+          "type": "typed_exp",
+          "named": true
+        },
+        {
+          "type": "unit_exp",
+          "named": true
+        },
+        {
+          "type": "vid_exp",
+          "named": true
+        },
+        {
+          "type": "while_exp",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "record_exp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "field_bind",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "record_pat",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "field_pattern",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "record_selector",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "record_ty",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "ty_field",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "resume_exp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "app_exp",
+          "named": true
+        },
+        {
+          "type": "case_exp",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "collection_exp",
+          "named": true
+        },
+        {
+          "type": "deref_exp",
+          "named": true
+        },
+        {
+          "type": "fn_exp",
+          "named": true
+        },
+        {
+          "type": "handle_exp",
+          "named": true
+        },
+        {
+          "type": "hole_exp",
+          "named": true
+        },
+        {
+          "type": "if_exp",
+          "named": true
+        },
+        {
+          "type": "infix_exp",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "interpolated_string",
+          "named": true
+        },
+        {
+          "type": "let_exp",
+          "named": true
+        },
+        {
+          "type": "list_exp",
+          "named": true
+        },
+        {
+          "type": "multiline_string",
+          "named": true
+        },
+        {
+          "type": "named_arg_exp",
+          "named": true
+        },
+        {
+          "type": "op_exp",
+          "named": true
+        },
+        {
+          "type": "paren_exp",
+          "named": true
+        },
+        {
+          "type": "perform_exp",
+          "named": true
+        },
+        {
+          "type": "raise_exp",
+          "named": true
+        },
+        {
+          "type": "raw_string",
+          "named": true
+        },
+        {
+          "type": "real_literal",
+          "named": true
+        },
+        {
+          "type": "record_exp",
+          "named": true
+        },
+        {
+          "type": "record_selector",
+          "named": true
+        },
+        {
+          "type": "resume_exp",
+          "named": true
+        },
+        {
+          "type": "sequence_exp",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_exp",
+          "named": true
+        },
+        {
+          "type": "typed_exp",
+          "named": true
+        },
+        {
+          "type": "unit_exp",
+          "named": true
+        },
+        {
+          "type": "vid_exp",
+          "named": true
+        },
+        {
+          "type": "while_exp",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "sequence_exp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "app_exp",
+          "named": true
+        },
+        {
+          "type": "case_exp",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "collection_exp",
+          "named": true
+        },
+        {
+          "type": "deref_exp",
+          "named": true
+        },
+        {
+          "type": "fn_exp",
+          "named": true
+        },
+        {
+          "type": "handle_exp",
+          "named": true
+        },
+        {
+          "type": "hole_exp",
+          "named": true
+        },
+        {
+          "type": "if_exp",
+          "named": true
+        },
+        {
+          "type": "infix_exp",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "interpolated_string",
+          "named": true
+        },
+        {
+          "type": "let_exp",
+          "named": true
+        },
+        {
+          "type": "list_exp",
+          "named": true
+        },
+        {
+          "type": "multiline_string",
+          "named": true
+        },
+        {
+          "type": "named_arg_exp",
+          "named": true
+        },
+        {
+          "type": "op_exp",
+          "named": true
+        },
+        {
+          "type": "paren_exp",
+          "named": true
+        },
+        {
+          "type": "perform_exp",
+          "named": true
+        },
+        {
+          "type": "raise_exp",
+          "named": true
+        },
+        {
+          "type": "raw_string",
+          "named": true
+        },
+        {
+          "type": "real_literal",
+          "named": true
+        },
+        {
+          "type": "record_exp",
+          "named": true
+        },
+        {
+          "type": "record_selector",
+          "named": true
+        },
+        {
+          "type": "resume_exp",
+          "named": true
+        },
+        {
+          "type": "sequence_exp",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_exp",
+          "named": true
+        },
+        {
+          "type": "typed_exp",
+          "named": true
+        },
+        {
+          "type": "unit_exp",
+          "named": true
+        },
+        {
+          "type": "vid_exp",
+          "named": true
+        },
+        {
+          "type": "while_exp",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "sharing_spec",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "longid",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "sig_sigexp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "spec",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "signature_decl",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "identifier",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "sig_sigexp",
+          "named": true
+        },
+        {
+          "type": "where_type_sigexp",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "source_file",
+    "named": true,
+    "root": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "abstype_decl",
+          "named": true
+        },
+        {
+          "type": "annotated_decl",
+          "named": true
+        },
+        {
+          "type": "datatype_decl",
+          "named": true
+        },
+        {
+          "type": "datatype_repl",
+          "named": true
+        },
+        {
+          "type": "effect_decl",
+          "named": true
+        },
+        {
+          "type": "exception_decl",
+          "named": true
+        },
+        {
+          "type": "export_decl",
+          "named": true
+        },
+        {
+          "type": "fixity_decl",
+          "named": true
+        },
+        {
+          "type": "fun_decl",
+          "named": true
+        },
+        {
+          "type": "functor_decl",
+          "named": true
+        },
+        {
+          "type": "import_decl",
+          "named": true
+        },
+        {
+          "type": "interface_decl",
+          "named": true
+        },
+        {
+          "type": "local_decl",
+          "named": true
+        },
+        {
+          "type": "module_decl",
+          "named": true
+        },
+        {
+          "type": "open_decl",
+          "named": true
+        },
+        {
+          "type": "signature_decl",
+          "named": true
+        },
+        {
+          "type": "structure_decl",
+          "named": true
+        },
+        {
+          "type": "type_decl",
+          "named": true
+        },
+        {
+          "type": "val_decl",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "spec",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "datatype_repl_spec",
+          "named": true
+        },
+        {
+          "type": "datatype_spec",
+          "named": true
+        },
+        {
+          "type": "eqtype_spec",
+          "named": true
+        },
+        {
+          "type": "exception_spec",
+          "named": true
+        },
+        {
+          "type": "include_spec",
+          "named": true
+        },
+        {
+          "type": "sharing_spec",
+          "named": true
+        },
+        {
+          "type": "structure_spec",
+          "named": true
+        },
+        {
+          "type": "type_spec",
+          "named": true
+        },
+        {
+          "type": "val_spec",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "string_literal",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "escape_sequence",
+          "named": true
+        },
+        {
+          "type": "string_content",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "struct_strexp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "abstype_decl",
+          "named": true
+        },
+        {
+          "type": "annotated_decl",
+          "named": true
+        },
+        {
+          "type": "datatype_decl",
+          "named": true
+        },
+        {
+          "type": "datatype_repl",
+          "named": true
+        },
+        {
+          "type": "effect_decl",
+          "named": true
+        },
+        {
+          "type": "exception_decl",
+          "named": true
+        },
+        {
+          "type": "export_decl",
+          "named": true
+        },
+        {
+          "type": "fixity_decl",
+          "named": true
+        },
+        {
+          "type": "fun_decl",
+          "named": true
+        },
+        {
+          "type": "functor_decl",
+          "named": true
+        },
+        {
+          "type": "import_decl",
+          "named": true
+        },
+        {
+          "type": "interface_decl",
+          "named": true
+        },
+        {
+          "type": "local_decl",
+          "named": true
+        },
+        {
+          "type": "module_decl",
+          "named": true
+        },
+        {
+          "type": "open_decl",
+          "named": true
+        },
+        {
+          "type": "signature_decl",
+          "named": true
+        },
+        {
+          "type": "structure_decl",
+          "named": true
+        },
+        {
+          "type": "type_decl",
+          "named": true
+        },
+        {
+          "type": "val_decl",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "structure_decl",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "identifier",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "ascription_strexp",
+          "named": true
+        },
+        {
+          "type": "begin_strexp",
+          "named": true
+        },
+        {
+          "type": "functor_app_strexp",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "let_strexp",
+          "named": true
+        },
+        {
+          "type": "longid",
+          "named": true
+        },
+        {
+          "type": "opaque_ascription_strexp",
+          "named": true
+        },
+        {
+          "type": "sig_sigexp",
+          "named": true
+        },
+        {
+          "type": "struct_strexp",
+          "named": true
+        },
+        {
+          "type": "where_type_sigexp",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "structure_spec",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "sig_sigexp",
+          "named": true
+        },
+        {
+          "type": "where_type_sigexp",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "tuple_exp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "app_exp",
+          "named": true
+        },
+        {
+          "type": "case_exp",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "collection_exp",
+          "named": true
+        },
+        {
+          "type": "deref_exp",
+          "named": true
+        },
+        {
+          "type": "fn_exp",
+          "named": true
+        },
+        {
+          "type": "handle_exp",
+          "named": true
+        },
+        {
+          "type": "hole_exp",
+          "named": true
+        },
+        {
+          "type": "if_exp",
+          "named": true
+        },
+        {
+          "type": "infix_exp",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "interpolated_string",
+          "named": true
+        },
+        {
+          "type": "let_exp",
+          "named": true
+        },
+        {
+          "type": "list_exp",
+          "named": true
+        },
+        {
+          "type": "multiline_string",
+          "named": true
+        },
+        {
+          "type": "named_arg_exp",
+          "named": true
+        },
+        {
+          "type": "op_exp",
+          "named": true
+        },
+        {
+          "type": "paren_exp",
+          "named": true
+        },
+        {
+          "type": "perform_exp",
+          "named": true
+        },
+        {
+          "type": "raise_exp",
+          "named": true
+        },
+        {
+          "type": "raw_string",
+          "named": true
+        },
+        {
+          "type": "real_literal",
+          "named": true
+        },
+        {
+          "type": "record_exp",
+          "named": true
+        },
+        {
+          "type": "record_selector",
+          "named": true
+        },
+        {
+          "type": "resume_exp",
+          "named": true
+        },
+        {
+          "type": "sequence_exp",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_exp",
+          "named": true
+        },
+        {
+          "type": "typed_exp",
+          "named": true
+        },
+        {
+          "type": "unit_exp",
+          "named": true
+        },
+        {
+          "type": "vid_exp",
+          "named": true
+        },
+        {
+          "type": "while_exp",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "tuple_pat",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "app_pat",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "hole_pat",
+          "named": true
+        },
+        {
+          "type": "infix_pat",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "layered_pat",
+          "named": true
+        },
+        {
+          "type": "list_pat",
+          "named": true
+        },
+        {
+          "type": "op_pat",
+          "named": true
+        },
+        {
+          "type": "or_pat",
+          "named": true
+        },
+        {
+          "type": "paren_pat",
+          "named": true
+        },
+        {
+          "type": "record_pat",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_pat",
+          "named": true
+        },
+        {
+          "type": "typed_pat",
+          "named": true
+        },
+        {
+          "type": "unit_pat",
+          "named": true
+        },
+        {
+          "type": "vid_pat",
+          "named": true
+        },
+        {
+          "type": "wildcard_pat",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "tuple_ty",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "fun_ty",
+          "named": true
+        },
+        {
+          "type": "paren_ty",
+          "named": true
+        },
+        {
+          "type": "record_ty",
+          "named": true
+        },
+        {
+          "type": "tuple_ty",
+          "named": true
+        },
+        {
+          "type": "tycon",
+          "named": true
+        },
+        {
+          "type": "tyvar",
+          "named": true
+        },
+        {
+          "type": "wildcard_ty",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "ty_field",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "fun_ty",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "paren_ty",
+          "named": true
+        },
+        {
+          "type": "record_ty",
+          "named": true
+        },
+        {
+          "type": "tuple_ty",
+          "named": true
+        },
+        {
+          "type": "tycon",
+          "named": true
+        },
+        {
+          "type": "tyvar",
+          "named": true
+        },
+        {
+          "type": "wildcard_ty",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "tycon",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "longid",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "fun_ty",
+          "named": true
+        },
+        {
+          "type": "longid",
+          "named": true
+        },
+        {
+          "type": "paren_ty",
+          "named": true
+        },
+        {
+          "type": "record_ty",
+          "named": true
+        },
+        {
+          "type": "tuple_ty",
+          "named": true
+        },
+        {
+          "type": "tycon",
+          "named": true
+        },
+        {
+          "type": "tyvar",
+          "named": true
+        },
+        {
+          "type": "wildcard_ty",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "typbind",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "fun_ty",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "paren_ty",
+          "named": true
+        },
+        {
+          "type": "record_ty",
+          "named": true
+        },
+        {
+          "type": "tuple_ty",
+          "named": true
+        },
+        {
+          "type": "tycon",
+          "named": true
+        },
+        {
+          "type": "tyvar",
+          "named": true
+        },
+        {
+          "type": "tyvar_seq",
+          "named": true
+        },
+        {
+          "type": "wildcard_ty",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "type_decl",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "typbind",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "type_spec",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "fun_ty",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "paren_ty",
+          "named": true
+        },
+        {
+          "type": "record_ty",
+          "named": true
+        },
+        {
+          "type": "tuple_ty",
+          "named": true
+        },
+        {
+          "type": "tycon",
+          "named": true
+        },
+        {
+          "type": "tyvar",
+          "named": true
+        },
+        {
+          "type": "tyvar_seq",
+          "named": true
+        },
+        {
+          "type": "wildcard_ty",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "typed_exp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "app_exp",
+          "named": true
+        },
+        {
+          "type": "case_exp",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "collection_exp",
+          "named": true
+        },
+        {
+          "type": "deref_exp",
+          "named": true
+        },
+        {
+          "type": "fn_exp",
+          "named": true
+        },
+        {
+          "type": "fun_ty",
+          "named": true
+        },
+        {
+          "type": "handle_exp",
+          "named": true
+        },
+        {
+          "type": "hole_exp",
+          "named": true
+        },
+        {
+          "type": "if_exp",
+          "named": true
+        },
+        {
+          "type": "infix_exp",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "interpolated_string",
+          "named": true
+        },
+        {
+          "type": "let_exp",
+          "named": true
+        },
+        {
+          "type": "list_exp",
+          "named": true
+        },
+        {
+          "type": "multiline_string",
+          "named": true
+        },
+        {
+          "type": "named_arg_exp",
+          "named": true
+        },
+        {
+          "type": "op_exp",
+          "named": true
+        },
+        {
+          "type": "paren_exp",
+          "named": true
+        },
+        {
+          "type": "paren_ty",
+          "named": true
+        },
+        {
+          "type": "perform_exp",
+          "named": true
+        },
+        {
+          "type": "raise_exp",
+          "named": true
+        },
+        {
+          "type": "raw_string",
+          "named": true
+        },
+        {
+          "type": "real_literal",
+          "named": true
+        },
+        {
+          "type": "record_exp",
+          "named": true
+        },
+        {
+          "type": "record_selector",
+          "named": true
+        },
+        {
+          "type": "record_ty",
+          "named": true
+        },
+        {
+          "type": "resume_exp",
+          "named": true
+        },
+        {
+          "type": "sequence_exp",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_exp",
+          "named": true
+        },
+        {
+          "type": "tuple_ty",
+          "named": true
+        },
+        {
+          "type": "tycon",
+          "named": true
+        },
+        {
+          "type": "typed_exp",
+          "named": true
+        },
+        {
+          "type": "tyvar",
+          "named": true
+        },
+        {
+          "type": "unit_exp",
+          "named": true
+        },
+        {
+          "type": "vid_exp",
+          "named": true
+        },
+        {
+          "type": "while_exp",
+          "named": true
+        },
+        {
+          "type": "wildcard_ty",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "typed_pat",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "app_pat",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "fun_ty",
+          "named": true
+        },
+        {
+          "type": "hole_pat",
+          "named": true
+        },
+        {
+          "type": "infix_pat",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "layered_pat",
+          "named": true
+        },
+        {
+          "type": "list_pat",
+          "named": true
+        },
+        {
+          "type": "op_pat",
+          "named": true
+        },
+        {
+          "type": "or_pat",
+          "named": true
+        },
+        {
+          "type": "paren_pat",
+          "named": true
+        },
+        {
+          "type": "paren_ty",
+          "named": true
+        },
+        {
+          "type": "record_pat",
+          "named": true
+        },
+        {
+          "type": "record_ty",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_pat",
+          "named": true
+        },
+        {
+          "type": "tuple_ty",
+          "named": true
+        },
+        {
+          "type": "tycon",
+          "named": true
+        },
+        {
+          "type": "typed_pat",
+          "named": true
+        },
+        {
+          "type": "tyvar",
+          "named": true
+        },
+        {
+          "type": "unit_pat",
+          "named": true
+        },
+        {
+          "type": "vid_pat",
+          "named": true
+        },
+        {
+          "type": "wildcard_pat",
+          "named": true
+        },
+        {
+          "type": "wildcard_ty",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "tyvar_seq",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "tyvar",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "unit_exp",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "unit_pat",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "val_decl",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "tyvar_seq",
+          "named": true
+        },
+        {
+          "type": "valbind",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "val_spec",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "fun_ty",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "paren_ty",
+          "named": true
+        },
+        {
+          "type": "record_ty",
+          "named": true
+        },
+        {
+          "type": "tuple_ty",
+          "named": true
+        },
+        {
+          "type": "tycon",
+          "named": true
+        },
+        {
+          "type": "tyvar",
+          "named": true
+        },
+        {
+          "type": "wildcard_ty",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "valbind",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "app_exp",
+          "named": true
+        },
+        {
+          "type": "app_pat",
+          "named": true
+        },
+        {
+          "type": "case_exp",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "collection_exp",
+          "named": true
+        },
+        {
+          "type": "deref_exp",
+          "named": true
+        },
+        {
+          "type": "fn_exp",
+          "named": true
+        },
+        {
+          "type": "handle_exp",
+          "named": true
+        },
+        {
+          "type": "hole_exp",
+          "named": true
+        },
+        {
+          "type": "hole_pat",
+          "named": true
+        },
+        {
+          "type": "if_exp",
+          "named": true
+        },
+        {
+          "type": "infix_exp",
+          "named": true
+        },
+        {
+          "type": "infix_pat",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "interpolated_string",
+          "named": true
+        },
+        {
+          "type": "layered_pat",
+          "named": true
+        },
+        {
+          "type": "let_exp",
+          "named": true
+        },
+        {
+          "type": "list_exp",
+          "named": true
+        },
+        {
+          "type": "list_pat",
+          "named": true
+        },
+        {
+          "type": "multiline_string",
+          "named": true
+        },
+        {
+          "type": "named_arg_exp",
+          "named": true
+        },
+        {
+          "type": "op_exp",
+          "named": true
+        },
+        {
+          "type": "op_pat",
+          "named": true
+        },
+        {
+          "type": "or_pat",
+          "named": true
+        },
+        {
+          "type": "paren_exp",
+          "named": true
+        },
+        {
+          "type": "paren_pat",
+          "named": true
+        },
+        {
+          "type": "perform_exp",
+          "named": true
+        },
+        {
+          "type": "raise_exp",
+          "named": true
+        },
+        {
+          "type": "raw_string",
+          "named": true
+        },
+        {
+          "type": "real_literal",
+          "named": true
+        },
+        {
+          "type": "record_exp",
+          "named": true
+        },
+        {
+          "type": "record_pat",
+          "named": true
+        },
+        {
+          "type": "record_selector",
+          "named": true
+        },
+        {
+          "type": "resume_exp",
+          "named": true
+        },
+        {
+          "type": "sequence_exp",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_exp",
+          "named": true
+        },
+        {
+          "type": "tuple_pat",
+          "named": true
+        },
+        {
+          "type": "typed_exp",
+          "named": true
+        },
+        {
+          "type": "typed_pat",
+          "named": true
+        },
+        {
+          "type": "unit_exp",
+          "named": true
+        },
+        {
+          "type": "unit_pat",
+          "named": true
+        },
+        {
+          "type": "vid_exp",
+          "named": true
+        },
+        {
+          "type": "vid_pat",
+          "named": true
+        },
+        {
+          "type": "while_exp",
+          "named": true
+        },
+        {
+          "type": "wildcard_pat",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "vid_exp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "longid",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "vid_pat",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "longid",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "where_type_sigexp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "fun_ty",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "longid",
+          "named": true
+        },
+        {
+          "type": "paren_ty",
+          "named": true
+        },
+        {
+          "type": "record_ty",
+          "named": true
+        },
+        {
+          "type": "sig_sigexp",
+          "named": true
+        },
+        {
+          "type": "tuple_ty",
+          "named": true
+        },
+        {
+          "type": "tycon",
+          "named": true
+        },
+        {
+          "type": "tyvar",
+          "named": true
+        },
+        {
+          "type": "tyvar_seq",
+          "named": true
+        },
+        {
+          "type": "where_type_sigexp",
+          "named": true
+        },
+        {
+          "type": "wildcard_ty",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "while_exp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "app_exp",
+          "named": true
+        },
+        {
+          "type": "case_exp",
+          "named": true
+        },
+        {
+          "type": "char_literal",
+          "named": true
+        },
+        {
+          "type": "collection_exp",
+          "named": true
+        },
+        {
+          "type": "deref_exp",
+          "named": true
+        },
+        {
+          "type": "fn_exp",
+          "named": true
+        },
+        {
+          "type": "handle_exp",
+          "named": true
+        },
+        {
+          "type": "hole_exp",
+          "named": true
+        },
+        {
+          "type": "if_exp",
+          "named": true
+        },
+        {
+          "type": "infix_exp",
+          "named": true
+        },
+        {
+          "type": "integer_literal",
+          "named": true
+        },
+        {
+          "type": "interpolated_string",
+          "named": true
+        },
+        {
+          "type": "let_exp",
+          "named": true
+        },
+        {
+          "type": "list_exp",
+          "named": true
+        },
+        {
+          "type": "multiline_string",
+          "named": true
+        },
+        {
+          "type": "named_arg_exp",
+          "named": true
+        },
+        {
+          "type": "op_exp",
+          "named": true
+        },
+        {
+          "type": "paren_exp",
+          "named": true
+        },
+        {
+          "type": "perform_exp",
+          "named": true
+        },
+        {
+          "type": "raise_exp",
+          "named": true
+        },
+        {
+          "type": "raw_string",
+          "named": true
+        },
+        {
+          "type": "real_literal",
+          "named": true
+        },
+        {
+          "type": "record_exp",
+          "named": true
+        },
+        {
+          "type": "record_selector",
+          "named": true
+        },
+        {
+          "type": "resume_exp",
+          "named": true
+        },
+        {
+          "type": "sequence_exp",
+          "named": true
+        },
+        {
+          "type": "string_literal",
+          "named": true
+        },
+        {
+          "type": "tuple_exp",
+          "named": true
+        },
+        {
+          "type": "typed_exp",
+          "named": true
+        },
+        {
+          "type": "unit_exp",
+          "named": true
+        },
+        {
+          "type": "vid_exp",
+          "named": true
+        },
+        {
+          "type": "while_exp",
+          "named": true
+        },
+        {
+          "type": "word_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "wildcard_pat",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "wildcard_ty",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "!",
+    "named": false
+  },
+  {
+    "type": "\"",
+    "named": false
+  },
+  {
+    "type": "#",
+    "named": false
+  },
+  {
+    "type": "(",
+    "named": false
+  },
+  {
+    "type": ")",
+    "named": false
+  },
+  {
+    "type": "*",
+    "named": false
+  },
+  {
+    "type": ",",
+    "named": false
+  },
+  {
+    "type": "->",
+    "named": false
+  },
+  {
+    "type": ".",
+    "named": false
+  },
+  {
+    "type": "...",
+    "named": false
+  },
+  {
+    "type": ":",
+    "named": false
+  },
+  {
+    "type": "::",
+    "named": false
+  },
+  {
+    "type": ":>",
+    "named": false
+  },
+  {
+    "type": ";",
+    "named": false
+  },
+  {
+    "type": "<",
+    "named": false
+  },
+  {
+    "type": "=",
+    "named": false
+  },
+  {
+    "type": "=>",
+    "named": false
+  },
+  {
+    "type": ">",
+    "named": false
+  },
+  {
+    "type": "?",
+    "named": false
+  },
+  {
+    "type": "?.",
+    "named": false
+  },
+  {
+    "type": "@",
+    "named": false
+  },
+  {
+    "type": "Actor",
+    "named": false
+  },
+  {
+    "type": "Async",
+    "named": false
+  },
+  {
+    "type": "Atomic",
+    "named": false
+  },
+  {
+    "type": "Channel",
+    "named": false
+  },
+  {
+    "type": "Exn",
+    "named": false
+  },
+  {
+    "type": "IO",
+    "named": false
+  },
+  {
+    "type": "Pure",
+    "named": false
+  },
+  {
+    "type": "Race",
+    "named": false
+  },
+  {
+    "type": "Spawn",
+    "named": false
+  },
+  {
+    "type": "[",
+    "named": false
+  },
+  {
+    "type": "]",
+    "named": false
+  },
+  {
+    "type": "_",
+    "named": false
+  },
+  {
+    "type": "abstype",
+    "named": false
+  },
+  {
+    "type": "and",
+    "named": false
+  },
+  {
+    "type": "as",
+    "named": false
+  },
+  {
+    "type": "begin",
+    "named": false
+  },
+  {
+    "type": "case",
+    "named": false
+  },
+  {
+    "type": "char_content",
+    "named": true
+  },
+  {
+    "type": "comment",
+    "named": true,
+    "extra": true
+  },
+  {
+    "type": "ctl",
+    "named": false
+  },
+  {
+    "type": "datatype",
+    "named": false
+  },
+  {
+    "type": "do",
+    "named": false
+  },
+  {
+    "type": "doc_comment",
+    "named": true,
+    "extra": true
+  },
+  {
+    "type": "effect",
+    "named": false
+  },
+  {
+    "type": "else",
+    "named": false
+  },
+  {
+    "type": "end",
+    "named": false
+  },
+  {
+    "type": "eqtype",
+    "named": false
+  },
+  {
+    "type": "escape_sequence",
+    "named": true
+  },
+  {
+    "type": "exception",
+    "named": false
+  },
+  {
+    "type": "export",
+    "named": false
+  },
+  {
+    "type": "fn",
+    "named": false
+  },
+  {
+    "type": "fun",
+    "named": false
+  },
+  {
+    "type": "functor",
+    "named": false
+  },
+  {
+    "type": "handle",
+    "named": false
+  },
+  {
+    "type": "identifier",
+    "named": true
+  },
+  {
+    "type": "if",
+    "named": false
+  },
+  {
+    "type": "import",
+    "named": false
+  },
+  {
+    "type": "in",
+    "named": false
+  },
+  {
+    "type": "include",
+    "named": false
+  },
+  {
+    "type": "infix",
+    "named": false
+  },
+  {
+    "type": "infixr",
+    "named": false
+  },
+  {
+    "type": "integer_literal",
+    "named": true
+  },
+  {
+    "type": "interface",
+    "named": false
+  },
+  {
+    "type": "interpolated_string_content",
+    "named": true
+  },
+  {
+    "type": "let",
+    "named": false
+  },
+  {
+    "type": "local",
+    "named": false
+  },
+  {
+    "type": "module",
+    "named": false
+  },
+  {
+    "type": "multiline_string",
+    "named": true
+  },
+  {
+    "type": "nonfix",
+    "named": false
+  },
+  {
+    "type": "of",
+    "named": false
+  },
+  {
+    "type": "op",
+    "named": false
+  },
+  {
+    "type": "open",
+    "named": false
+  },
+  {
+    "type": "operator",
+    "named": true
+  },
+  {
+    "type": "perform",
+    "named": false
+  },
+  {
+    "type": "raise",
+    "named": false
+  },
+  {
+    "type": "raw_string",
+    "named": true
+  },
+  {
+    "type": "real_literal",
+    "named": true
+  },
+  {
+    "type": "rec",
+    "named": false
+  },
+  {
+    "type": "resume",
+    "named": false
+  },
+  {
+    "type": "return",
+    "named": false
+  },
+  {
+    "type": "sharing",
+    "named": false
+  },
+  {
+    "type": "sig",
+    "named": false
+  },
+  {
+    "type": "signature",
+    "named": false
+  },
+  {
+    "type": "string_content",
+    "named": true
+  },
+  {
+    "type": "struct",
+    "named": false
+  },
+  {
+    "type": "structure",
+    "named": false
+  },
+  {
+    "type": "symbolic_identifier",
+    "named": true
+  },
+  {
+    "type": "then",
+    "named": false
+  },
+  {
+    "type": "type",
+    "named": false
+  },
+  {
+    "type": "tyvar",
+    "named": true
+  },
+  {
+    "type": "unless",
+    "named": false
+  },
+  {
+    "type": "val",
+    "named": false
+  },
+  {
+    "type": "when",
+    "named": false
+  },
+  {
+    "type": "where",
+    "named": false
+  },
+  {
+    "type": "while",
+    "named": false
+  },
+  {
+    "type": "with",
+    "named": false
+  },
+  {
+    "type": "withtype",
+    "named": false
+  },
+  {
+    "type": "word_literal",
+    "named": true
+  },
+  {
+    "type": "{",
+    "named": false
+  },
+  {
+    "type": "|",
+    "named": false
+  },
+  {
+    "type": "}",
+    "named": false
+  },
+  {
+    "type": "~",
+    "named": false
+  }
+]

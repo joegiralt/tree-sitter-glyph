@@ -1,0 +1,317 @@
+==================
+pipe forward
+==================
+
+val r = xs |> map f |> filter p
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (vid_pat
+        (longid
+          (identifier)))
+      (infix_exp
+        (infix_exp
+          (vid_exp
+            (longid
+              (identifier)))
+          operator: (operator)
+          (app_exp
+            (vid_exp
+              (longid
+                (identifier)))
+            (vid_exp
+              (longid
+                (identifier)))))
+        operator: (operator)
+        (app_exp
+          (vid_exp
+            (longid
+              (identifier)))
+          (vid_exp
+            (longid
+              (identifier))))))))
+
+==================
+safe navigation
+==================
+
+val x = record?.field
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (vid_pat
+        (longid
+          (identifier)))
+      (infix_exp
+        (vid_exp
+          (longid
+            (identifier)))
+        (identifier)))))
+
+==================
+perform expression
+==================
+
+val _ = perform raise "error"
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (wildcard_pat)
+      (perform_exp
+        (raise_exp
+          (string_literal
+            (string_content)))))))
+
+==================
+resume expression
+==================
+
+val _ = resume value
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (wildcard_pat)
+      (resume_exp
+        (vid_exp
+          (longid
+            (identifier)))))))
+
+==================
+handle expression with fun arm
+==================
+
+val r = handle (fn () => action ()) () with
+  fun fail msg => "default"
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (vid_pat
+        (longid
+          (identifier)))
+      (handle_exp
+        (app_exp
+          (paren_exp
+            (fn_exp
+              (match
+                (match_arm
+                  (unit_pat)
+                  (app_exp
+                    (vid_exp
+                      (longid
+                        (identifier)))
+                    (unit_exp))))))
+          (unit_exp))
+        (handler_match
+          (handler_arm
+            (identifier)
+            (vid_pat
+              (longid
+                (identifier)))
+            (string_literal
+              (string_content))))))))
+
+==================
+handle expression with ctl arm
+==================
+
+val r = handle body with
+  ctl fail msg => resume "ok"
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (vid_pat
+        (longid
+          (identifier)))
+      (handle_exp
+        (vid_exp
+          (longid
+            (identifier)))
+        (handler_match
+          (handler_arm
+            (identifier)
+            (vid_pat
+              (longid
+                (identifier)))
+            (resume_exp
+              (string_literal
+                (string_content)))))))))
+
+==================
+handle expression with return arm
+==================
+
+val r = handle body with
+  | fun get () => resume 0
+  | return x => x
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (vid_pat
+        (longid
+          (identifier)))
+      (handle_exp
+        (vid_exp
+          (longid
+            (identifier)))
+        (handler_match
+          (handler_arm
+            (identifier)
+            (unit_pat)
+            (resume_exp
+              (integer_literal)))
+          (handler_arm
+            (vid_pat
+              (longid
+                (identifier)))
+            (vid_exp
+              (longid
+                (identifier)))))))))
+
+==================
+collection — Array
+==================
+
+val a = Array[1, 2, 3]
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (vid_pat
+        (longid
+          (identifier)))
+      (app_exp
+        (vid_exp
+          (longid
+            (identifier)))
+        (list_exp
+          (integer_literal)
+          (integer_literal)
+          (integer_literal))))))
+
+==================
+collection — Array with comma
+==================
+
+val a = Array[1, 2, 3]
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (vid_pat
+        (longid
+          (identifier)))
+      (app_exp
+        (vid_exp
+          (longid
+            (identifier)))
+        (list_exp
+          (integer_literal)
+          (integer_literal)
+          (integer_literal))))))
+
+==================
+collection — Tuple
+==================
+
+val t = Tuple(1, 2, 3)
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (vid_pat
+        (longid
+          (identifier)))
+      (app_exp
+        (vid_exp
+          (longid
+            (identifier)))
+        (tuple_exp
+          (integer_literal)
+          (integer_literal)
+          (integer_literal))))))
+
+==================
+annotation with args
+==================
+
+@[derive(Eq, Ord)]
+datatype color = Red | Green | Blue
+
+---
+
+(source_file
+  (annotated_decl
+    (annotation
+      (annotation_body
+        name: (identifier)
+        (identifier)
+        (identifier)))
+    (datatype_decl
+      (datbind
+        (identifier)
+        (conbind
+          name: (identifier))
+        (conbind
+          name: (identifier))
+        (conbind
+          name: (identifier))))))
+
+==================
+effect declaration
+==================
+
+effect Fail = sig
+  ctl raise : string -> unit
+  fun log : string -> unit
+end
+
+---
+
+(source_file
+  (effect_decl
+    (identifier)
+    (op_decl
+      (identifier)
+      (fun_ty
+        (tycon
+          (longid
+            (identifier)))
+        (tycon
+          (longid
+            (identifier)))))
+    (op_decl
+      (identifier)
+      (fun_ty
+        (tycon
+          (longid
+            (identifier)))
+        (tycon
+          (longid
+            (identifier)))))))

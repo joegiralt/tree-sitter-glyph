@@ -1,0 +1,181 @@
+==================
+structure declaration
+==================
+
+structure Pair = struct
+  type t = int * int
+  fun make x y = (x, y)
+end
+
+---
+
+(source_file
+  (structure_decl
+    name: (identifier)
+    (struct_strexp
+      (type_decl
+        (typbind
+          (identifier)
+          (tuple_ty
+            (tycon
+              (longid
+                (identifier)))
+            (tycon
+              (longid
+                (identifier))))))
+      (fun_decl
+        (funbind
+          (fun_clause
+            name: (identifier)
+            (vid_pat
+              (longid
+                (identifier)))
+            (vid_pat
+              (longid
+                (identifier)))
+            (tuple_exp
+              (vid_exp
+                (longid
+                  (identifier)))
+              (vid_exp
+                (longid
+                  (identifier))))))))))
+
+==================
+signature declaration
+==================
+
+signature STACK = sig
+  type 'a t
+  val push : 'a -> 'a t -> 'a t
+  val pop : 'a t -> 'a t
+end
+
+---
+
+(source_file
+  (signature_decl
+    name: (identifier)
+    (sig_sigexp
+      (spec
+        (type_spec
+          (tyvar_seq
+            (tyvar))
+          (identifier)))
+      (spec
+        (val_spec
+          (identifier)
+          (fun_ty
+            (tyvar)
+            (fun_ty
+              (tycon
+                (tyvar)
+                name: (longid
+                  (identifier)))
+              (tycon
+                (tyvar)
+                name: (longid
+                  (identifier)))))))
+      (spec
+        (val_spec
+          (identifier)
+          (fun_ty
+            (tycon
+              (tyvar)
+              name: (longid
+                (identifier)))
+            (tycon
+              (tyvar)
+              name: (longid
+                (identifier)))))))))
+
+==================
+structure with transparent ascription
+==================
+
+structure S : SIG = struct
+  val x = 42
+end
+
+---
+
+(source_file
+  (structure_decl
+    name: (identifier)
+    (identifier)
+    (struct_strexp
+      (val_decl
+        (valbind
+          (vid_pat
+            (longid
+              (identifier)))
+          (integer_literal))))))
+
+==================
+structure with opaque ascription
+==================
+
+structure S :> SIG = struct
+  val x = 42
+end
+
+---
+
+(source_file
+  (structure_decl
+    name: (identifier)
+    (identifier)
+    (struct_strexp
+      (val_decl
+        (valbind
+          (vid_pat
+            (longid
+              (identifier)))
+          (integer_literal))))))
+
+==================
+functor declaration
+==================
+
+functor MakeSet(Ord: ORD) = struct
+  type t = Ord.t list
+end
+
+---
+
+(source_file
+  (functor_decl
+    (functorbind
+      name: (identifier)
+      (identifier)
+      (identifier)
+      (struct_strexp
+        (type_decl
+          (typbind
+            (identifier)
+            (tycon
+              (tycon
+                (longid
+                  module: (identifier)
+                  (identifier)))
+              name: (longid
+                (identifier)))))))))
+
+==================
+where type
+==================
+
+signature S = SIG where type t = int
+
+---
+
+(source_file
+  (signature_decl
+    name: (identifier)
+    (where_type_sigexp
+      (identifier)
+      (longid
+        (identifier))
+      (tycon
+        (longid
+          (identifier))))))

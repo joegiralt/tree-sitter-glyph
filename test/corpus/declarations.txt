@@ -1,0 +1,296 @@
+==================
+val binding
+==================
+
+val x = 42
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (vid_pat
+        (longid
+          (identifier)))
+      (integer_literal))))
+
+==================
+val rec binding
+==================
+
+val rec f = fn x => x
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (vid_pat
+        (longid
+          (identifier)))
+      (fn_exp
+        (match
+          (match_arm
+            (vid_pat
+              (longid
+                (identifier)))
+            (vid_exp
+              (longid
+                (identifier)))))))))
+
+==================
+fun declaration — single clause
+==================
+
+fun inc x = x + 1
+
+---
+
+(source_file
+  (fun_decl
+    (funbind
+      (fun_clause
+        name: (identifier)
+        (vid_pat
+          (longid
+            (identifier)))
+        (infix_exp
+          (vid_exp
+            (longid
+              (identifier)))
+          operator: (operator)
+          (integer_literal))))))
+
+==================
+fun declaration — multiple clauses
+==================
+
+fun fib 0 = 1
+  | fib 1 = 1
+  | fib n = fib (n - 1) + fib (n - 2)
+
+---
+
+(source_file
+  (fun_decl
+    (funbind
+      (fun_clause
+        name: (identifier)
+        (integer_literal)
+        (integer_literal))
+      (fun_clause
+        name: (identifier)
+        (integer_literal)
+        (integer_literal))
+      (fun_clause
+        name: (identifier)
+        (vid_pat
+          (longid
+            (identifier)))
+        (infix_exp
+          (app_exp
+            (vid_exp
+              (longid
+                (identifier)))
+            (paren_exp
+              (infix_exp
+                (vid_exp
+                  (longid
+                    (identifier)))
+                operator: (operator)
+                (integer_literal))))
+          operator: (operator)
+          (app_exp
+            (vid_exp
+              (longid
+                (identifier)))
+            (paren_exp
+              (infix_exp
+                (vid_exp
+                  (longid
+                    (identifier)))
+                operator: (operator)
+                (integer_literal)))))))))
+
+==================
+type declaration
+==================
+
+type point = int * int
+
+---
+
+(source_file
+  (type_decl
+    (typbind
+      (identifier)
+      (tuple_ty
+        (tycon
+          (longid
+            (identifier)))
+        (tycon
+          (longid
+            (identifier)))))))
+
+==================
+datatype declaration
+==================
+
+datatype shape = Circle of real
+               | Rect of real * real
+
+---
+
+(source_file
+  (datatype_decl
+    (datbind
+      (identifier)
+      (conbind
+        name: (identifier)
+        (tycon
+          (longid
+            (identifier))))
+      (conbind
+        name: (identifier)
+        (tuple_ty
+          (tycon
+            (longid
+              (identifier)))
+          (tycon
+            (longid
+              (identifier))))))))
+
+==================
+exception declaration
+==================
+
+exception NotFound
+exception Error of string
+
+---
+
+(source_file
+  (exception_decl
+    (exbind
+      (identifier)))
+  (exception_decl
+    (exbind
+      (identifier)
+      (tycon
+        (longid
+          (identifier))))))
+
+==================
+local declaration
+==================
+
+local
+  val x = 1
+in
+  val y = x + 1
+end
+
+---
+
+(source_file
+  (local_decl
+    (val_decl
+      (valbind
+        (vid_pat
+          (longid
+            (identifier)))
+        (integer_literal)))
+    (val_decl
+      (valbind
+        (vid_pat
+          (longid
+            (identifier)))
+        (infix_exp
+          (vid_exp
+            (longid
+              (identifier)))
+          operator: (operator)
+          (integer_literal))))))
+
+==================
+open declaration
+==================
+
+open List Option
+
+---
+
+(source_file
+  (open_decl
+    (longid
+      (identifier))
+    (longid
+      (identifier))))
+
+==================
+fixity declaration
+==================
+
+infix 6 +++
+
+---
+
+(source_file
+  (fixity_decl
+    (integer_literal)
+    (symbolic_identifier)))
+
+==================
+effect declaration
+==================
+
+effect Fail = sig
+  ctl raise : string -> unit
+end
+
+---
+
+(source_file
+  (effect_decl
+    (identifier)
+    (op_decl
+      (identifier)
+      (fun_ty
+        (tycon
+          (longid
+            (identifier)))
+        (tycon
+          (longid
+            (identifier)))))))
+
+==================
+annotation
+==================
+
+@[fip]
+fun reverse xs = rev xs nil
+
+---
+
+(source_file
+  (annotated_decl
+    (annotation
+      (annotation_body
+        name: (identifier)))
+    (fun_decl
+      (funbind
+        (fun_clause
+          name: (identifier)
+          (vid_pat
+            (longid
+              (identifier)))
+          (app_exp
+            (vid_exp
+              (longid
+                (identifier)))
+            (vid_exp
+              (longid
+                (identifier)))
+            (vid_exp
+              (longid
+                (identifier)))))))))

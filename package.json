@@ -1,0 +1,17 @@
+{
+  "name": "tree-sitter-glyph",
+  "version": "0.1.0",
+  "description": "Tree-sitter grammar for the Glyph programming language",
+  "main": "bindings/node",
+  "keywords": ["tree-sitter", "parser", "glyph", "sml"],
+  "tree-sitter": [
+    {
+      "scope": "source.glyph",
+      "file-types": ["glyph", "sml", "sig", "fun"],
+      "highlights": "queries/highlights.scm"
+    }
+  ],
+  "devDependencies": {
+    "tree-sitter-cli": "^0.26.0"
+  }
+}

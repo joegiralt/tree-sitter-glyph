@@ -1,0 +1,170 @@
+==================
+type variable
+==================
+
+type 'a box = 'a ref
+
+---
+
+(source_file
+  (type_decl
+    (typbind
+      (tyvar_seq
+        (tyvar))
+      (identifier)
+      (tycon
+        (tyvar)
+        (longid
+          (identifier))))))
+
+==================
+function type
+==================
+
+type fn_t = int -> string
+
+---
+
+(source_file
+  (type_decl
+    (typbind
+      (identifier)
+      (fun_ty
+        (tycon
+          (longid
+            (identifier)))
+        (tycon
+          (longid
+            (identifier)))))))
+
+==================
+tuple type
+==================
+
+type pair = int * string
+
+---
+
+(source_file
+  (type_decl
+    (typbind
+      (identifier)
+      (tuple_ty
+        (tycon
+          (longid
+            (identifier)))
+        (tycon
+          (longid
+            (identifier)))))))
+
+==================
+record type
+==================
+
+type point = {x: int, y: int}
+
+---
+
+(source_file
+  (type_decl
+    (typbind
+      (identifier)
+      (record_ty
+        (ty_field
+          (identifier)
+          (tycon
+            (longid
+              (identifier))))
+        (ty_field
+          (identifier)
+          (tycon
+            (longid
+              (identifier))))))))
+
+==================
+postfix type constructor
+==================
+
+type xs = int list
+
+---
+
+(source_file
+  (type_decl
+    (typbind
+      (identifier)
+      (tycon
+        (tycon
+          (longid
+            (identifier)))
+        (longid
+          (identifier))))))
+
+==================
+effect annotation
+==================
+
+type io_fn = int -><IO> string
+
+---
+
+(source_file
+  (type_decl
+    (typbind
+      (identifier)
+      (fun_ty
+        (tycon
+          (longid
+            (identifier)))
+        (effect_annotation
+          (effect_row
+            (effect_name)))
+        (tycon
+          (longid
+            (identifier)))))))
+
+==================
+multiple effect annotations
+==================
+
+type complex = int -><IO, Exn> string
+
+---
+
+(source_file
+  (type_decl
+    (typbind
+      (identifier)
+      (fun_ty
+        (tycon
+          (longid
+            (identifier)))
+        (effect_annotation
+          (effect_row
+            (effect_name)
+            (effect_name)))
+        (tycon
+          (longid
+            (identifier)))))))
+
+==================
+parameterized datatype
+==================
+
+datatype ('a, 'b) either = Left of 'a | Right of 'b
+
+---
+
+(source_file
+  (datatype_decl
+    (datbind
+      (tyvar_seq
+        (tyvar)
+        (tyvar))
+      (identifier)
+      (conbind
+        name: (identifier)
+        (tyvar))
+      (conbind
+        name: (identifier)
+        (tyvar)))))

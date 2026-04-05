@@ -1,0 +1,402 @@
+==================
+integer literals
+==================
+
+val x = 42
+val y = ~5
+val z = 0xFF
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (vid_pat
+        (longid
+          (identifier)))
+      (integer_literal)))
+  (val_decl
+    (valbind
+      (vid_pat
+        (longid
+          (identifier)))
+      (integer_literal)))
+  (val_decl
+    (valbind
+      (vid_pat
+        (longid
+          (identifier)))
+      (integer_literal))))
+
+==================
+string literal
+==================
+
+val s = "hello"
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (vid_pat
+        (longid
+          (identifier)))
+      (string_literal
+        (string_content)))))
+
+==================
+if expression
+==================
+
+val x = if true then 1 else 2
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (vid_pat
+        (longid
+          (identifier)))
+      (if_exp
+        (vid_exp
+          (longid
+            (identifier)))
+        (integer_literal)
+        (integer_literal)))))
+
+==================
+case expression
+==================
+
+val r = case x of
+  0 => "zero"
+| n => "other"
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (vid_pat
+        (longid
+          (identifier)))
+      (case_exp
+        (vid_exp
+          (longid
+            (identifier)))
+        (match
+          (match_arm
+            (integer_literal)
+            (string_literal
+              (string_content)))
+          (match_arm
+            (vid_pat
+              (longid
+                (identifier)))
+            (string_literal
+              (string_content))))))))
+
+==================
+fn expression
+==================
+
+val inc = fn x => x + 1
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (vid_pat
+        (longid
+          (identifier)))
+      (fn_exp
+        (match
+          (match_arm
+            (vid_pat
+              (longid
+                (identifier)))
+            (infix_exp
+              (vid_exp
+                (longid
+                  (identifier)))
+              operator: (operator)
+              (integer_literal))))))))
+
+==================
+let expression
+==================
+
+val r = let val x = 1 in x + 2 end
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (vid_pat
+        (longid
+          (identifier)))
+      (let_exp
+        (val_decl
+          (valbind
+            (vid_pat
+              (longid
+                (identifier)))
+            (integer_literal)))
+        (infix_exp
+          (vid_exp
+            (longid
+              (identifier)))
+          operator: (operator)
+          (integer_literal))))))
+
+==================
+record expression
+==================
+
+val pt = {x = 1, y = 2}
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (vid_pat
+        (longid
+          (identifier)))
+      (record_exp
+        (field_bind
+          label: (identifier)
+          (integer_literal))
+        (field_bind
+          label: (identifier)
+          (integer_literal))))))
+
+==================
+list expression
+==================
+
+val xs = [1, 2, 3]
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (vid_pat
+        (longid
+          (identifier)))
+      (list_exp
+        (integer_literal)
+        (integer_literal)
+        (integer_literal)))))
+
+==================
+tuple expression
+==================
+
+val t = (1, "two", 3.0)
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (vid_pat
+        (longid
+          (identifier)))
+      (tuple_exp
+        (integer_literal)
+        (string_literal
+          (string_content))
+        (real_literal)))))
+
+==================
+infix operators — precedence
+==================
+
+val x = 1 + 2 * 3
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (vid_pat
+        (longid
+          (identifier)))
+      (infix_exp
+        (integer_literal)
+        operator: (operator)
+        (infix_exp
+          (integer_literal)
+          operator: (operator)
+          (integer_literal))))))
+
+==================
+andalso orelse
+==================
+
+val b = x > 0 andalso x < 10 orelse y = 0
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (vid_pat
+        (longid
+          (identifier)))
+      (infix_exp
+        (infix_exp
+          (infix_exp
+            (vid_exp
+              (longid
+                (identifier)))
+            operator: (operator)
+            (integer_literal))
+          operator: (operator)
+          (infix_exp
+            (vid_exp
+              (longid
+                (identifier)))
+            operator: (operator)
+            (integer_literal)))
+        operator: (operator)
+        (infix_exp
+          (vid_exp
+            (longid
+              (identifier)))
+          operator: (operator)
+          (integer_literal))))))
+
+==================
+pipe forward
+==================
+
+val r = xs |> List.map f |> List.filter p
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (vid_pat
+        (longid
+          (identifier)))
+      (infix_exp
+        (infix_exp
+          (vid_exp
+            (longid
+              (identifier)))
+          operator: (operator)
+          (app_exp
+            (vid_exp
+              (longid
+                module: (identifier)
+                (identifier)))
+            (vid_exp
+              (longid
+                (identifier)))))
+        operator: (operator)
+        (app_exp
+          (vid_exp
+            (longid
+              module: (identifier)
+              (identifier)))
+          (vid_exp
+            (longid
+              (identifier))))))))
+
+==================
+raise expression
+==================
+
+val _ = raise NotFound
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (wildcard_pat)
+      (raise_exp
+        (vid_exp
+          (longid
+            (identifier)))))))
+
+==================
+application expression
+==================
+
+val r = f x y z
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (vid_pat
+        (longid
+          (identifier)))
+      (app_exp
+        (vid_exp
+          (longid
+            (identifier)))
+        (vid_exp
+          (longid
+            (identifier)))
+        (vid_exp
+          (longid
+            (identifier)))
+        (vid_exp
+          (longid
+            (identifier)))))))
+
+==================
+cons operator
+==================
+
+val xs = 1 :: 2 :: nil
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (vid_pat
+        (longid
+          (identifier)))
+      (infix_exp
+        (integer_literal)
+        operator: (operator)
+        (infix_exp
+          (integer_literal)
+          operator: (operator)
+          (vid_exp
+            (longid
+              (identifier))))))))
+
+==================
+record selector
+==================
+
+val x = #name record
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (vid_pat
+        (longid
+          (identifier)))
+      (app_exp
+        (record_selector
+          (identifier))
+        (vid_exp
+          (longid
+            (identifier)))))))

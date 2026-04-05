@@ -1,0 +1,273 @@
+==================
+wildcard pattern
+==================
+
+val _ = 42
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (wildcard_pat)
+      (integer_literal))))
+
+==================
+tuple pattern
+==================
+
+val (x, y) = (1, 2)
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (tuple_pat
+        (vid_pat
+          (longid
+            (identifier)))
+        (vid_pat
+          (longid
+            (identifier))))
+      (tuple_exp
+        (integer_literal)
+        (integer_literal)))))
+
+==================
+list pattern
+==================
+
+val [a, b] = [1, 2]
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (list_pat
+        (vid_pat
+          (longid
+            (identifier)))
+        (vid_pat
+          (longid
+            (identifier))))
+      (list_exp
+        (integer_literal)
+        (integer_literal)))))
+
+==================
+cons pattern
+==================
+
+fun len (x :: xs) = 1 + len xs
+  | len nil = 0
+
+---
+
+(source_file
+  (fun_decl
+    (funbind
+      (fun_clause
+        name: (identifier)
+        (paren_pat
+          (infix_pat
+            (vid_pat
+              (longid
+                (identifier)))
+            (vid_pat
+              (longid
+                (identifier)))))
+        (infix_exp
+          (integer_literal)
+          operator: (operator)
+          (app_exp
+            (vid_exp
+              (longid
+                (identifier)))
+            (vid_exp
+              (longid
+                (identifier))))))
+      (fun_clause
+        name: (identifier)
+        (vid_pat
+          (longid
+            (identifier)))
+        (integer_literal)))))
+
+==================
+constructed pattern
+==================
+
+fun show (SOME x) = x
+  | show NONE = "none"
+
+---
+
+(source_file
+  (fun_decl
+    (funbind
+      (fun_clause
+        name: (identifier)
+        (paren_pat
+          (app_pat
+            (vid_pat
+              (longid
+                (identifier)))
+            (vid_pat
+              (longid
+                (identifier)))))
+        (vid_exp
+          (longid
+            (identifier))))
+      (fun_clause
+        name: (identifier)
+        (vid_pat
+          (longid
+            (identifier)))
+        (string_literal
+          (string_content))))))
+
+==================
+typed pattern
+==================
+
+val (x : int) = 42
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (paren_pat
+        (typed_pat
+          (vid_pat
+            (longid
+              (identifier)))
+          (tycon
+            (longid
+              (identifier)))))
+      (integer_literal))))
+
+==================
+layered pattern
+==================
+
+fun f (all as (x, y)) = all
+
+---
+
+(source_file
+  (fun_decl
+    (funbind
+      (fun_clause
+        name: (identifier)
+        (paren_pat
+          (layered_pat
+            (identifier)
+            (tuple_pat
+              (vid_pat
+                (longid
+                  (identifier)))
+              (vid_pat
+                (longid
+                  (identifier))))))
+        (vid_exp
+          (longid
+            (identifier)))))))
+
+==================
+record pattern
+==================
+
+fun getName {name, age, ...} = name
+
+---
+
+(source_file
+  (fun_decl
+    (funbind
+      (fun_clause
+        name: (identifier)
+        (record_pat
+          (field_pattern
+            label: (identifier))
+          (field_pattern
+            label: (identifier)))
+        (vid_exp
+          (longid
+            (identifier)))))))
+
+==================
+or pattern in case
+==================
+
+val r = case x of
+  (0 | 1 | 2 | 3) => true
+| _ => false
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (vid_pat
+        (longid
+          (identifier)))
+      (case_exp
+        (vid_exp
+          (longid
+            (identifier)))
+        (match
+          (match_arm
+            (or_pat
+              (integer_literal)
+              (integer_literal)
+              (integer_literal)
+              (integer_literal))
+            (vid_exp
+              (longid
+                (identifier))))
+          (match_arm
+            (wildcard_pat)
+            (vid_exp
+              (longid
+                (identifier)))))))))
+
+==================
+guard clause in case
+==================
+
+val r = case x of
+  n when n > 0 => "positive"
+| _ => "other"
+
+---
+
+(source_file
+  (val_decl
+    (valbind
+      (vid_pat
+        (longid
+          (identifier)))
+      (case_exp
+        (vid_exp
+          (longid
+            (identifier)))
+        (match
+          (match_arm
+            (vid_pat
+              (longid
+                (identifier)))
+            (infix_exp
+              (vid_exp
+                (longid
+                  (identifier)))
+              operator: (operator)
+              (integer_literal))
+            (string_literal
+              (string_content)))
+          (match_arm
+            (wildcard_pat)
+            (string_literal
+              (string_content))))))))

@@ -1,0 +1,26 @@
+{
+  "grammars": [
+    {
+      "name": "glyph",
+      "camelcase": "Glyph",
+      "scope": "source.glyph",
+      "path": ".",
+      "file-types": ["glyph", "sml", "sig", "fun"],
+      "highlights": "queries/highlights.scm"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "Tree-sitter grammar for the Glyph programming language",
+    "authors": [{ "name": "Glyph Contributors" }],
+    "links": {
+      "repository": "https://github.com/glyph-lang/tree-sitter-glyph"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "node": false,
+    "rust": false
+  }
+}
