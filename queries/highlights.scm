@@ -124,8 +124,6 @@
 (string_literal) @string
 (multiline_string) @string
 (raw_string) @string
-(interpolated_string) @string
-(interpolated_string_content) @string
 (char_literal) @string.special
 
 (escape_sequence) @string.escape

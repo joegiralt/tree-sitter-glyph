@@ -2589,52 +2589,6 @@
         }
       ]
     },
-    "interpolated_string": {
-      "type": "SEQ",
-      "members": [
-        {
-          "type": "SYMBOL",
-          "name": "_interpolated_string_start"
-        },
-        {
-          "type": "REPEAT",
-          "content": {
-            "type": "CHOICE",
-            "members": [
-              {
-                "type": "SYMBOL",
-                "name": "interpolated_string_content"
-              },
-              {
-                "type": "SYMBOL",
-                "name": "interpolation"
-              }
-            ]
-          }
-        },
-        {
-          "type": "SYMBOL",
-          "name": "_interpolated_string_end"
-        }
-      ]
-    },
-    "interpolation": {
-      "type": "SEQ",
-      "members": [
-        {
-          "type": "SYMBOL",
-          "name": "_interpolation_start"
-        },
-        {
-          "type": "SYMBOL",
-          "name": "_exp"
-        },
-        {
-          "type": "SYMBOL",
-          "name": "_interpolation_end"
-        }
-      ]
-    },
     "_pat": {
       "type": "CHOICE",
       "members": [
@@ -4806,10 +4760,6 @@
         },
         {
           "type": "SYMBOL",
-          "name": "interpolated_string"
-        },
-        {
-          "type": "SYMBOL",
           "name": "char_literal"
         }
       ]
@@ -4843,26 +4793,6 @@
     {
       "type": "SYMBOL",
       "name": "multiline_string"
-    },
-    {
-      "type": "SYMBOL",
-      "name": "_interpolated_string_start"
-    },
-    {
-      "type": "SYMBOL",
-      "name": "interpolated_string_content"
-    },
-    {
-      "type": "SYMBOL",
-      "name": "_interpolated_string_end"
-    },
-    {
-      "type": "SYMBOL",
-      "name": "_interpolation_start"
-    },
-    {
-      "type": "SYMBOL",
-      "name": "_interpolation_end"
     }
   ],
   "inline": [

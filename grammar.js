@@ -58,11 +58,6 @@ module.exports = grammar({
     $.comment,
     $.doc_comment,
     $.multiline_string,
-    $._interpolated_string_start,
-    $.interpolated_string_content,
-    $._interpolated_string_end,
-    $._interpolation_start,
-    $._interpolation_end,
   ],
 
   word: $ => $.identifier,
@@ -378,20 +373,6 @@ module.exports = grammar({
       field('label', $.identifier),
     ),
 
-    interpolated_string: $ => seq(
-      $._interpolated_string_start,
-      repeat(choice(
-        $.interpolated_string_content,
-        $.interpolation,
-      )),
-      $._interpolated_string_end,
-    ),
-
-    interpolation: $ => seq(
-      $._interpolation_start,
-      $._exp,
-      $._interpolation_end,
-    ),
 
     // ──────────────────────────────────────────────
     // Patterns
@@ -710,7 +691,6 @@ module.exports = grammar({
       $.string_literal,
       $.multiline_string,
       $.raw_string,
-      $.interpolated_string,
       $.char_literal,
     ),
   },

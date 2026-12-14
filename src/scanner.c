@@ -1,6 +1,6 @@
 // External scanner for tree-sitter-glyph
-// Handles: nested block comments, doc comments, triple-quoted strings,
-// and string interpolation (f"...{expr}...")
+// Handles: nested block comments, doc comments, triple-quoted strings.
+// `f"…"` is not a token (#3149, ADR-142): `f"x"` is `f` applied to `"x"`.
 
 #include "tree_sitter/parser.h"
 #include <string.h>
@@ -9,44 +9,27 @@ enum TokenType {
   COMMENT,
   DOC_COMMENT,
   MULTILINE_STRING,
-  INTERPOLATED_STRING_START,
-  INTERPOLATED_STRING_CONTENT,
-  INTERPOLATED_STRING_END,
-  INTERPOLATION_START,
-  INTERPOLATION_END,
 };
 
-// Scanner state persisted across calls
-typedef struct {
-  uint8_t interp_brace_depth;
-  bool in_interpolated_string;
-} Scanner;
-
+// The scanner keeps no state between calls.
 void *tree_sitter_glyph_external_scanner_create(void) {
-  Scanner *scanner = calloc(1, sizeof(Scanner));
-  return scanner;
+  return NULL;
 }
 
 void tree_sitter_glyph_external_scanner_destroy(void *payload) {
-  free(payload);
+  (void)payload;
 }
 
 unsigned tree_sitter_glyph_external_scanner_serialize(void *payload, char *buffer) {
-  Scanner *scanner = (Scanner *)payload;
-  buffer[0] = scanner->interp_brace_depth;
-  buffer[1] = scanner->in_interpolated_string ? 1 : 0;
-  return 2;
+  (void)payload;
+  (void)buffer;
+  return 0;
 }
 
 void tree_sitter_glyph_external_scanner_deserialize(void *payload, const char *buffer, unsigned length) {
-  Scanner *scanner = (Scanner *)payload;
-  if (length >= 2) {
-    scanner->interp_brace_depth = buffer[0];
-    scanner->in_interpolated_string = buffer[1] != 0;
-  } else {
-    scanner->interp_brace_depth = 0;
-    scanner->in_interpolated_string = false;
-  }
+  (void)payload;
+  (void)buffer;
+  (void)length;
 }
 
 static void advance(TSLexer *lexer) {
@@ -120,108 +103,12 @@ static bool scan_triple_string(TSLexer *lexer) {
   return false;
 }
 
-// Scan interpolated string start: f"
-static bool scan_interpolated_string_start(TSLexer *lexer, Scanner *scanner) {
-  // We've seen 'f' — check for '"'
-  if (lexer->lookahead != '"') return false;
-  advance(lexer); // consume '"'
-  scanner->in_interpolated_string = true;
-  scanner->interp_brace_depth = 0;
-  return true;
-}
-
-// Scan interpolated string content (text between interpolations)
-static bool scan_interpolated_string_content(TSLexer *lexer, Scanner *scanner) {
-  if (!scanner->in_interpolated_string) return false;
-
-  bool has_content = false;
-  while (!lexer->eof(lexer)) {
-    if (lexer->lookahead == '"') {
-      // End of string — don't consume, let _end handle it
-      break;
-    } else if (lexer->lookahead == '{') {
-      // Start of interpolation — don't consume
-      break;
-    } else if (lexer->lookahead == '\\') {
-      advance(lexer); // backslash
-      if (!lexer->eof(lexer)) advance(lexer); // escaped char
-      has_content = true;
-    } else {
-      advance(lexer);
-      has_content = true;
-    }
-  }
-  return has_content;
-}
-
-// Scan interpolated string end: closing "
-static bool scan_interpolated_string_end(TSLexer *lexer, Scanner *scanner) {
-  if (!scanner->in_interpolated_string) return false;
-  if (lexer->lookahead != '"') return false;
-  advance(lexer);
-  scanner->in_interpolated_string = false;
-  return true;
-}
-
-// Scan interpolation start: { inside f"..."
-static bool scan_interpolation_start(TSLexer *lexer, Scanner *scanner) {
-  if (!scanner->in_interpolated_string) return false;
-  if (lexer->lookahead != '{') return false;
-  advance(lexer);
-  scanner->interp_brace_depth = 1;
-  return true;
-}
-
-// Scan interpolation end: } that closes the interpolation
-static bool scan_interpolation_end(TSLexer *lexer, Scanner *scanner) {
-  if (!scanner->in_interpolated_string) return false;
-  if (lexer->lookahead != '}') return false;
-  if (scanner->interp_brace_depth != 1) return false;
-  advance(lexer);
-  scanner->interp_brace_depth = 0;
-  return true;
-}
-
 bool tree_sitter_glyph_external_scanner_scan(
   void *payload,
   TSLexer *lexer,
   const bool *valid_symbols
 ) {
-  Scanner *scanner = (Scanner *)payload;
-
-  // Handle interpolation end first (highest priority when in interpolation)
-  if (valid_symbols[INTERPOLATION_END] && scanner->in_interpolated_string) {
-    if (scan_interpolation_end(lexer, scanner)) {
-      lexer->result_symbol = INTERPOLATION_END;
-      return true;
-    }
-  }
-
-  // Handle interpolation start
-  if (valid_symbols[INTERPOLATION_START] && scanner->in_interpolated_string) {
-    if (scan_interpolation_start(lexer, scanner)) {
-      lexer->result_symbol = INTERPOLATION_START;
-      return true;
-    }
-  }
-
-  // Handle interpolated string content
-  if (valid_symbols[INTERPOLATED_STRING_CONTENT] && scanner->in_interpolated_string) {
-    lexer->mark_end(lexer);
-    if (scan_interpolated_string_content(lexer, scanner)) {
-      lexer->mark_end(lexer);
-      lexer->result_symbol = INTERPOLATED_STRING_CONTENT;
-      return true;
-    }
-  }
-
-  // Handle interpolated string end
-  if (valid_symbols[INTERPOLATED_STRING_END] && scanner->in_interpolated_string) {
-    if (scan_interpolated_string_end(lexer, scanner)) {
-      lexer->result_symbol = INTERPOLATED_STRING_END;
-      return true;
-    }
-  }
+  (void)payload;
 
   // Skip whitespace for comment/string detection
   while (lexer->lookahead == ' ' || lexer->lookahead == '\t' ||
@@ -258,19 +145,6 @@ bool tree_sitter_glyph_external_scanner_scan(
       if (scan_triple_string(lexer)) {
         lexer->mark_end(lexer);
         lexer->result_symbol = MULTILINE_STRING;
-        return true;
-      }
-    }
-  }
-
-  // Interpolated string start: f"..."
-  if (valid_symbols[INTERPOLATED_STRING_START]) {
-    if (lexer->lookahead == 'f') {
-      lexer->mark_end(lexer);
-      advance(lexer);
-      if (scan_interpolated_string_start(lexer, scanner)) {
-        lexer->mark_end(lexer);
-        lexer->result_symbol = INTERPOLATED_STRING_START;
         return true;
       }
     }
